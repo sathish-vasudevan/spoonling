@@ -1,0 +1,152 @@
+﻿side_id,side_code,side_name,side_role,side_category,vegetarian_flag,description,status
+SD_COCONUT_CHUTNEY,COCONUT_CHUTNEY,Coconut Chutney,primary_side,chutney,true,"Coconut Chutney, curated as a chutney side or accompaniment.",active
+SD_MINT_COCONUT_CHUTNEY,MINT_COCONUT_CHUTNEY,Mint Coconut Chutney,primary_side,chutney,true,"Mint Coconut Chutney, curated as a chutney side or accompaniment.",active
+SD_CORIANDER_COCONUT_CHUTNEY,CORIANDER_COCONUT_CHUTNEY,Coriander Coconut Chutney,primary_side,chutney,true,"Coriander Coconut Chutney, curated as a chutney side or accompaniment.",active
+SD_TOMATO_CHUTNEY,TOMATO_CHUTNEY,Tomato Chutney,primary_side,chutney,true,"Tomato Chutney, curated as a chutney side or accompaniment.",active
+SD_ONION_TOMATO_CHUTNEY,ONION_TOMATO_CHUTNEY,Onion Tomato Chutney,primary_side,chutney,true,"Onion Tomato Chutney, curated as a chutney side or accompaniment.",active
+SD_PEANUT_CHUTNEY,PEANUT_CHUTNEY,Peanut Chutney,primary_side,chutney,true,"Peanut Chutney, curated as a chutney side or accompaniment.",active
+SD_GINGER_CHUTNEY,GINGER_CHUTNEY,Ginger Chutney,primary_side,chutney,true,"Ginger Chutney, curated as a chutney side or accompaniment.",active
+SD_GARLIC_CHUTNEY,GARLIC_CHUTNEY,Garlic Chutney,primary_side,chutney,true,"Garlic Chutney, curated as a chutney side or accompaniment.",active
+SD_CURRY_LEAF_CHUTNEY,CURRY_LEAF_CHUTNEY,Curry Leaf Chutney,primary_side,chutney,true,"Curry Leaf Chutney, curated as a chutney side or accompaniment.",active
+SD_PUDINA_CHUTNEY,PUDINA_CHUTNEY,Pudina Chutney,primary_side,chutney,true,"Pudina Chutney, curated as a chutney side or accompaniment.",active
+SD_KARA_CHUTNEY,KARA_CHUTNEY,Kara Chutney,primary_side,chutney,true,"Kara Chutney, curated as a chutney side or accompaniment.",active
+SD_SESAME_CHUTNEY,SESAME_CHUTNEY,Sesame Chutney,primary_side,chutney,true,"Sesame Chutney, curated as a chutney side or accompaniment.",active
+SD_ROASTED_GRAM_CHUTNEY,ROASTED_GRAM_CHUTNEY,Roasted Gram Chutney,primary_side,chutney,true,"Roasted Gram Chutney, curated as a chutney side or accompaniment.",active
+SD_RAW_MANGO_CHUTNEY,RAW_MANGO_CHUTNEY,Raw Mango Chutney,primary_side,chutney,true,"Raw Mango Chutney, curated as a chutney side or accompaniment.",active
+SD_GREEN_CHAAT_CHUTNEY,GREEN_CHAAT_CHUTNEY,Green Chaat Chutney,primary_side,chutney,true,"Green Chaat Chutney, curated as a chutney side or accompaniment.",active
+SD_SWEET_TAMARIND_CHUTNEY,SWEET_TAMARIND_CHUTNEY,Sweet Tamarind Chutney,primary_side,chutney,true,"Sweet Tamarind Chutney, curated as a chutney side or accompaniment.",active
+SD_MOMO_RED_CHUTNEY,MOMO_RED_CHUTNEY,Momo Red Chutney,primary_side,chutney,true,"Momo Red Chutney, curated as a chutney side or accompaniment.",active
+SD_TIFFIN_SAMBAR,TIFFIN_SAMBAR,Tiffin Sambar,primary_side,gravy,true,"Tiffin Sambar, curated as a gravy side or accompaniment.",active
+SD_MEAL_SAMBAR,MEAL_SAMBAR,Meal Sambar,primary_side,gravy,true,"Meal Sambar, curated as a gravy side or accompaniment.",active
+SD_ARACHUVITTA_SAMBAR,ARACHUVITTA_SAMBAR,Arachuvitta Sambar,primary_side,gravy,true,"Arachuvitta Sambar, curated as a gravy side or accompaniment.",active
+SD_RASAM,RASAM,Rasam,primary_side,gravy,true,"Rasam, curated as a gravy side or accompaniment.",active
+SD_PEPPER_RASAM,PEPPER_RASAM,Pepper Rasam,primary_side,gravy,true,"Pepper Rasam, curated as a gravy side or accompaniment.",active
+SD_TOMATO_RASAM,TOMATO_RASAM,Tomato Rasam,primary_side,gravy,true,"Tomato Rasam, curated as a gravy side or accompaniment.",active
+SD_LEMON_RASAM,LEMON_RASAM,Lemon Rasam,primary_side,gravy,true,"Lemon Rasam, curated as a gravy side or accompaniment.",active
+SD_MOR_KUZHAMBU,MOR_KUZHAMBU,Mor Kuzhambu,primary_side,gravy,true,"Mor Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_VATHA_KUZHAMBU,VATHA_KUZHAMBU,Vatha Kuzhambu,primary_side,gravy,true,"Vatha Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_KARA_KUZHAMBU,KARA_KUZHAMBU,Kara Kuzhambu,primary_side,gravy,true,"Kara Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_PULI_KUZHAMBU,PULI_KUZHAMBU,Puli Kuzhambu,primary_side,gravy,true,"Puli Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_VENDHAYA_KUZHAMBU,VENDHAYA_KUZHAMBU,Vendhaya Kuzhambu,primary_side,gravy,true,"Vendhaya Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_POONDU_KUZHAMBU,POONDU_KUZHAMBU,Poondu Kuzhambu,primary_side,gravy,true,"Poondu Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_ENNAI_KATHIRIKAI,ENNAI_KATHIRIKAI,Ennai Kathirikai Kuzhambu,primary_side,gravy,true,"Ennai Kathirikai Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_VEG_KURMA,VEG_KURMA,Vegetable Kurma,primary_side,gravy,true,"Vegetable Kurma, curated as a gravy side or accompaniment.",active
+SD_POTATO_MASALA,POTATO_MASALA,Potato Masala,primary_side,gravy,true,"Potato Masala, curated as a gravy side or accompaniment.",active
+SD_POTATO_KURMA,POTATO_KURMA,Potato Kurma,primary_side,gravy,true,"Potato Kurma, curated as a gravy side or accompaniment.",active
+SD_VEG_STEW,VEG_STEW,Vegetable Stew,primary_side,gravy,true,"Vegetable Stew, curated as a gravy side or accompaniment.",active
+SD_POTATO_STEW,POTATO_STEW,Potato Stew,primary_side,gravy,true,"Potato Stew, curated as a gravy side or accompaniment.",active
+SD_KADALA_CURRY,KADALA_CURRY,Kadala Curry,primary_side,gravy,true,"Kadala Curry, curated as a gravy side or accompaniment.",active
+SD_VEG_SALNA,VEG_SALNA,Vegetable Salna,primary_side,gravy,true,"Vegetable Salna, curated as a gravy side or accompaniment.",active
+SD_BIRYANI_BRINJAL_GRAVY,BIRYANI_BRINJAL_GRAVY,Biryani Brinjal Gravy,primary_side,gravy,true,"Biryani Brinjal Gravy, curated as a gravy side or accompaniment.",active
+SD_VEG_SHORBA,VEG_SHORBA,Vegetable Shorba,primary_side,gravy,true,"Vegetable Shorba, curated as a gravy side or accompaniment.",active
+SD_BRINJAL_GOTHSU,BRINJAL_GOTHSU,Brinjal Gothsu,primary_side,gravy,true,"Brinjal Gothsu, curated as a gravy side or accompaniment.",active
+SD_TOMATO_GOTHSU,TOMATO_GOTHSU,Tomato Gothsu,primary_side,gravy,true,"Tomato Gothsu, curated as a gravy side or accompaniment.",active
+SD_AVIAL,AVIAL,Avial,primary_side,gravy,true,"Avial, curated as a gravy side or accompaniment.",active
+SD_KEERAI_KOOTU,KEERAI_KOOTU,Keerai Kootu,primary_side,gravy,true,"Keerai Kootu, curated as a gravy side or accompaniment.",active
+SD_CHOW_CHOW_KOOTU,CHOW_CHOW_KOOTU,Chow Chow Kootu,primary_side,gravy,true,"Chow Chow Kootu, curated as a gravy side or accompaniment.",active
+SD_CABBAGE_KOOTU,CABBAGE_KOOTU,Cabbage Kootu,primary_side,gravy,true,"Cabbage Kootu, curated as a gravy side or accompaniment.",active
+SD_SNAKE_GOURD_KOOTU,SNAKE_GOURD_KOOTU,Snake Gourd Kootu,primary_side,gravy,true,"Snake Gourd Kootu, curated as a gravy side or accompaniment.",active
+SD_PUMPKIN_KOOTU,PUMPKIN_KOOTU,Pumpkin Kootu,primary_side,gravy,true,"Pumpkin Kootu, curated as a gravy side or accompaniment.",active
+SD_KEERAI_MASIYAL,KEERAI_MASIYAL,Keerai Masiyal,primary_side,gravy,true,"Keerai Masiyal, curated as a gravy side or accompaniment.",active
+SD_PLAIN_PARUPPU,PLAIN_PARUPPU,Plain Paruppu,primary_side,gravy,true,"Plain Paruppu, curated as a gravy side or accompaniment.",active
+SD_CHANA_MASALA,CHANA_MASALA,Chana Masala,primary_side,gravy,true,"Chana Masala, curated as a gravy side or accompaniment.",active
+SD_RAJMA_MASALA,RAJMA_MASALA,Rajma Masala,primary_side,gravy,true,"Rajma Masala, curated as a gravy side or accompaniment.",active
+SD_DAL_TADKA,DAL_TADKA,Dal Tadka,primary_side,gravy,true,"Dal Tadka, curated as a gravy side or accompaniment.",active
+SD_DAL_FRY,DAL_FRY,Dal Fry,primary_side,gravy,true,"Dal Fry, curated as a gravy side or accompaniment.",active
+SD_DAL_MAKHANI,DAL_MAKHANI,Dal Makhani,primary_side,gravy,true,"Dal Makhani, curated as a gravy side or accompaniment.",active
+SD_PANEER_BUTTER_MASALA,PANEER_BUTTER_MASALA,Paneer Butter Masala,primary_side,gravy,true,"Paneer Butter Masala, curated as a gravy side or accompaniment.",active
+SD_KADAI_PANEER,KADAI_PANEER,Kadai Paneer,primary_side,gravy,true,"Kadai Paneer, curated as a gravy side or accompaniment.",active
+SD_PALAK_PANEER,PALAK_PANEER,Palak Paneer,primary_side,gravy,true,"Palak Paneer, curated as a gravy side or accompaniment.",active
+SD_MUSHROOM_MASALA,MUSHROOM_MASALA,Mushroom Masala,primary_side,gravy,true,"Mushroom Masala, curated as a gravy side or accompaniment.",active
+SD_CHOLE,CHOLE,Chole,primary_side,gravy,true,"Chole, curated as a gravy side or accompaniment.",active
+SD_ALOO_GOBI,ALOO_GOBI,Aloo Gobi,primary_side,gravy,true,"Aloo Gobi, curated as a gravy side or accompaniment.",active
+SD_BHINDI_MASALA,BHINDI_MASALA,Bhindi Masala,primary_side,gravy,true,"Bhindi Masala, curated as a gravy side or accompaniment.",active
+SD_MIXED_VEG_SABZI,MIXED_VEG_SABZI,Mixed Vegetable Sabzi,primary_side,gravy,true,"Mixed Vegetable Sabzi, curated as a gravy side or accompaniment.",active
+SD_POTATO_FRY,POTATO_FRY,Potato Fry,secondary_side,dry_side,true,"Potato Fry, curated as a dry side side or accompaniment.",active
+SD_RAW_BANANA_FRY,RAW_BANANA_FRY,Raw Banana Fry,secondary_side,dry_side,true,"Raw Banana Fry, curated as a dry side side or accompaniment.",active
+SD_YAM_FRY,YAM_FRY,Yam Fry,secondary_side,dry_side,true,"Yam Fry, curated as a dry side side or accompaniment.",active
+SD_OKRA_FRY,OKRA_FRY,Okra Fry,secondary_side,dry_side,true,"Okra Fry, curated as a dry side side or accompaniment.",active
+SD_BRINJAL_FRY,BRINJAL_FRY,Brinjal Fry,secondary_side,dry_side,true,"Brinjal Fry, curated as a dry side side or accompaniment.",active
+SD_CAULIFLOWER_FRY,CAULIFLOWER_FRY,Cauliflower Fry,secondary_side,dry_side,true,"Cauliflower Fry, curated as a dry side side or accompaniment.",active
+SD_BEANS_PORIYAL,BEANS_PORIYAL,Beans Poriyal,secondary_side,dry_side,true,"Beans Poriyal, curated as a dry side side or accompaniment.",active
+SD_CARROT_BEANS_PORIYAL,CARROT_BEANS_PORIYAL,Carrot Beans Poriyal,secondary_side,dry_side,true,"Carrot Beans Poriyal, curated as a dry side side or accompaniment.",active
+SD_CABBAGE_PORIYAL,CABBAGE_PORIYAL,Cabbage Poriyal,secondary_side,dry_side,true,"Cabbage Poriyal, curated as a dry side side or accompaniment.",active
+SD_BEETROOT_PORIYAL,BEETROOT_PORIYAL,Beetroot Poriyal,secondary_side,dry_side,true,"Beetroot Poriyal, curated as a dry side side or accompaniment.",active
+SD_SNAKE_GOURD_PORIYAL,SNAKE_GOURD_PORIYAL,Snake Gourd Poriyal,secondary_side,dry_side,true,"Snake Gourd Poriyal, curated as a dry side side or accompaniment.",active
+SD_BROAD_BEANS_PORIYAL,BROAD_BEANS_PORIYAL,Broad Beans Poriyal,secondary_side,dry_side,true,"Broad Beans Poriyal, curated as a dry side side or accompaniment.",active
+SD_PLANTAIN_STEM_PORIYAL,PLANTAIN_STEM_PORIYAL,Plantain Stem Poriyal,secondary_side,dry_side,true,"Plantain Stem Poriyal, curated as a dry side side or accompaniment.",active
+SD_PLANTAIN_FLOWER_PORIYAL,PLANTAIN_FLOWER_PORIYAL,Plantain Flower Poriyal,secondary_side,dry_side,true,"Plantain Flower Poriyal, curated as a dry side side or accompaniment.",active
+SD_URULAI_ROAST,URULAI_ROAST,Urulai Roast,secondary_side,dry_side,true,"Urulai Roast, curated as a dry side side or accompaniment.",active
+SD_VENDAKKAI_MANDI,VENDAKKAI_MANDI,Vendakkai Mandi,secondary_side,dry_side,true,"Vendakkai Mandi, curated as a dry side side or accompaniment.",active
+SD_MUSHROOM_PEPPER_FRY,MUSHROOM_PEPPER_FRY,Mushroom Pepper Fry,secondary_side,dry_side,true,"Mushroom Pepper Fry, curated as a dry side side or accompaniment.",active
+SD_GOBI_65,GOBI_65,Gobi 65,secondary_side,dry_side,true,"Gobi 65, curated as a dry side side or accompaniment.",active
+SD_PANEER_65,PANEER_65,Paneer 65,secondary_side,dry_side,true,"Paneer 65, curated as a dry side side or accompaniment.",active
+SD_BABY_CORN_FRY,BABY_CORN_FRY,Baby Corn Fry,secondary_side,dry_side,true,"Baby Corn Fry, curated as a dry side side or accompaniment.",active
+SD_VEG_MANCHURIAN_DRY,VEG_MANCHURIAN_DRY,Vegetable Manchurian Dry,secondary_side,dry_side,true,"Vegetable Manchurian Dry, curated as a dry side side or accompaniment.",active
+SD_CHILLI_PANEER_DRY,CHILLI_PANEER_DRY,Chilli Paneer Dry,secondary_side,dry_side,true,"Chilli Paneer Dry, curated as a dry side side or accompaniment.",active
+SD_CHICKEN_CURRY,CHICKEN_CURRY,Chicken Curry,primary_side,gravy,false,"Chicken Curry, curated as a gravy side or accompaniment.",active
+SD_CHICKEN_CHETTINAD,CHICKEN_CHETTINAD,Chicken Chettinad,primary_side,gravy,false,"Chicken Chettinad, curated as a gravy side or accompaniment.",active
+SD_COUNTRY_CHICKEN_CURRY,COUNTRY_CHICKEN_CURRY,Country Chicken Curry,primary_side,gravy,false,"Country Chicken Curry, curated as a gravy side or accompaniment.",active
+SD_PEPPER_CHICKEN_GRAVY,PEPPER_CHICKEN_GRAVY,Pepper Chicken Gravy,primary_side,gravy,false,"Pepper Chicken Gravy, curated as a gravy side or accompaniment.",active
+SD_MUTTON_CURRY,MUTTON_CURRY,Mutton Curry,primary_side,gravy,false,"Mutton Curry, curated as a gravy side or accompaniment.",active
+SD_MUTTON_KUZHAMBU,MUTTON_KUZHAMBU,Mutton Kuzhambu,primary_side,gravy,false,"Mutton Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_EGG_CURRY,EGG_CURRY,Egg Curry,primary_side,gravy,false,"Egg Curry, curated as a gravy side or accompaniment.",active
+SD_FISH_CURRY,FISH_CURRY,Fish Curry,primary_side,gravy,false,"Fish Curry, curated as a gravy side or accompaniment.",active
+SD_MEEN_KUZHAMBU,MEEN_KUZHAMBU,Meen Kuzhambu,primary_side,gravy,false,"Meen Kuzhambu, curated as a gravy side or accompaniment.",active
+SD_PRAWN_CURRY,PRAWN_CURRY,Prawn Curry,primary_side,gravy,false,"Prawn Curry, curated as a gravy side or accompaniment.",active
+SD_CRAB_CURRY,CRAB_CURRY,Crab Curry,primary_side,gravy,false,"Crab Curry, curated as a gravy side or accompaniment.",active
+SD_CHICKEN_SALNA,CHICKEN_SALNA,Chicken Salna,primary_side,gravy,false,"Chicken Salna, curated as a gravy side or accompaniment.",active
+SD_MUTTON_SALNA,MUTTON_SALNA,Mutton Salna,primary_side,gravy,false,"Mutton Salna, curated as a gravy side or accompaniment.",active
+SD_EGG_SALNA,EGG_SALNA,Egg Salna,primary_side,gravy,false,"Egg Salna, curated as a gravy side or accompaniment.",active
+SD_CHICKEN_STEW,CHICKEN_STEW,Chicken Stew,primary_side,gravy,false,"Chicken Stew, curated as a gravy side or accompaniment.",active
+SD_CHICKEN_65,CHICKEN_65,Chicken 65,secondary_side,dry_side,false,"Chicken 65, curated as a dry side side or accompaniment.",active
+SD_CHICKEN_FRY,CHICKEN_FRY,Chicken Fry,secondary_side,dry_side,false,"Chicken Fry, curated as a dry side side or accompaniment.",active
+SD_CHICKEN_VARUVAL,CHICKEN_VARUVAL,Chicken Varuval,secondary_side,dry_side,false,"Chicken Varuval, curated as a dry side side or accompaniment.",active
+SD_PEPPER_CHICKEN_DRY,PEPPER_CHICKEN_DRY,Pepper Chicken Dry,secondary_side,dry_side,false,"Pepper Chicken Dry, curated as a dry side side or accompaniment.",active
+SD_MUTTON_CHUKKA,MUTTON_CHUKKA,Mutton Chukka,secondary_side,dry_side,false,"Mutton Chukka, curated as a dry side side or accompaniment.",active
+SD_MUTTON_PEPPER_FRY,MUTTON_PEPPER_FRY,Mutton Pepper Fry,secondary_side,dry_side,false,"Mutton Pepper Fry, curated as a dry side side or accompaniment.",active
+SD_FISH_FRY,FISH_FRY,Fish Fry,secondary_side,dry_side,false,"Fish Fry, curated as a dry side side or accompaniment.",active
+SD_NETHILI_FRY,NETHILI_FRY,Nethili Fry,secondary_side,dry_side,false,"Nethili Fry, curated as a dry side side or accompaniment.",active
+SD_PRAWN_FRY,PRAWN_FRY,Prawn Fry,secondary_side,dry_side,false,"Prawn Fry, curated as a dry side side or accompaniment.",active
+SD_BOILED_EGG,BOILED_EGG,Boiled Egg,secondary_side,protein_side,false,"Boiled Egg, curated as a protein side side or accompaniment.",active
+SD_OMELETTE,OMELETTE,Omelette,secondary_side,protein_side,false,"Omelette, curated as a protein side side or accompaniment.",active
+SD_EGG_PODIMAS,EGG_PODIMAS,Egg Podimas,secondary_side,protein_side,false,"Egg Podimas, curated as a protein side side or accompaniment.",active
+SD_CHICKEN_MANCHURIAN_DRY,CHICKEN_MANCHURIAN_DRY,Chicken Manchurian Dry,secondary_side,dry_side,false,"Chicken Manchurian Dry, curated as a dry side side or accompaniment.",active
+SD_CHILLI_CHICKEN_DRY,CHILLI_CHICKEN_DRY,Chilli Chicken Dry,secondary_side,dry_side,false,"Chilli Chicken Dry, curated as a dry side side or accompaniment.",active
+SD_VEG_MANCHURIAN_GRAVY,VEG_MANCHURIAN_GRAVY,Vegetable Manchurian Gravy,primary_side,gravy,true,"Vegetable Manchurian Gravy, curated as a gravy side or accompaniment.",active
+SD_GOBI_MANCHURIAN_GRAVY,GOBI_MANCHURIAN_GRAVY,Gobi Manchurian Gravy,primary_side,gravy,true,"Gobi Manchurian Gravy, curated as a gravy side or accompaniment.",active
+SD_CHILLI_PANEER_GRAVY,CHILLI_PANEER_GRAVY,Chilli Paneer Gravy,primary_side,gravy,true,"Chilli Paneer Gravy, curated as a gravy side or accompaniment.",active
+SD_CHILLI_CHICKEN_GRAVY,CHILLI_CHICKEN_GRAVY,Chilli Chicken Gravy,primary_side,gravy,false,"Chilli Chicken Gravy, curated as a gravy side or accompaniment.",active
+SD_CHICKEN_MANCHURIAN_GRAVY,CHICKEN_MANCHURIAN_GRAVY,Chicken Manchurian Gravy,primary_side,gravy,false,"Chicken Manchurian Gravy, curated as a gravy side or accompaniment.",active
+SD_VEG_SPRING_ROLL,VEG_SPRING_ROLL,Vegetable Spring Roll,secondary_side,fried_side,true,"Vegetable Spring Roll, curated as a fried side side or accompaniment.",active
+SD_CHICKEN_SPRING_ROLL,CHICKEN_SPRING_ROLL,Chicken Spring Roll,secondary_side,fried_side,false,"Chicken Spring Roll, curated as a fried side side or accompaniment.",active
+SD_ONION_RAITA,ONION_RAITA,Onion Raita,secondary_side,raita,true,"Onion Raita, curated as a raita side or accompaniment.",active
+SD_CUCUMBER_RAITA,CUCUMBER_RAITA,Cucumber Raita,secondary_side,raita,true,"Cucumber Raita, curated as a raita side or accompaniment.",active
+SD_BOONDI_RAITA,BOONDI_RAITA,Boondi Raita,secondary_side,raita,true,"Boondi Raita, curated as a raita side or accompaniment.",active
+SD_PLAIN_CURD,PLAIN_CURD,Plain Curd,secondary_side,raita,true,"Plain Curd, curated as a raita side or accompaniment.",active
+SD_GREEN_SALAD,GREEN_SALAD,Green Salad,secondary_side,salad,true,"Green Salad, curated as a salad side or accompaniment.",active
+SD_KACHUMBER_SALAD,KACHUMBER_SALAD,Kachumber Salad,secondary_side,salad,true,"Kachumber Salad, curated as a salad side or accompaniment.",active
+SD_SLICED_ONION,SLICED_ONION,Sliced Onion,secondary_side,salad,true,"Sliced Onion, curated as a salad side or accompaniment.",active
+SD_LEMON_WEDGE,LEMON_WEDGE,Lemon Wedge,optional_add_on,condiment,true,"Lemon Wedge, curated as a condiment side or accompaniment.",active
+SD_IDLI_PODI,IDLI_PODI,Idli Podi,optional_add_on,podi,true,"Idli Podi, curated as a podi side or accompaniment.",active
+SD_CURRY_LEAF_PODI,CURRY_LEAF_PODI,Curry Leaf Podi,optional_add_on,podi,true,"Curry Leaf Podi, curated as a podi side or accompaniment.",active
+SD_SESAME_PODI,SESAME_PODI,Sesame Podi,optional_add_on,podi,true,"Sesame Podi, curated as a podi side or accompaniment.",active
+SD_PARUPPU_PODI,PARUPPU_PODI,Paruppu Podi,optional_add_on,podi,true,"Paruppu Podi, curated as a podi side or accompaniment.",active
+SD_GHEE,GHEE,Ghee,optional_add_on,condiment,true,"Ghee, curated as a condiment side or accompaniment.",active
+SD_BUTTER,BUTTER,Butter,optional_add_on,condiment,true,"Butter, curated as a condiment side or accompaniment.",active
+SD_MANGO_PICKLE,MANGO_PICKLE,Mango Pickle,optional_add_on,pickle,true,"Mango Pickle, curated as a pickle side or accompaniment.",active
+SD_LEMON_PICKLE,LEMON_PICKLE,Lemon Pickle,optional_add_on,pickle,true,"Lemon Pickle, curated as a pickle side or accompaniment.",active
+SD_GARLIC_PICKLE,GARLIC_PICKLE,Garlic Pickle,optional_add_on,pickle,true,"Garlic Pickle, curated as a pickle side or accompaniment.",active
+SD_APPALAM,APPALAM,Appalam,secondary_side,fried_side,true,"Appalam, curated as a fried side side or accompaniment.",active
+SD_PAPAD,PAPAD,Papad,secondary_side,fried_side,true,"Papad, curated as a fried side side or accompaniment.",active
+SD_MOR_MILAGAI,MOR_MILAGAI,Mor Milagai,secondary_side,fried_side,true,"Mor Milagai, curated as a fried side side or accompaniment.",active
+SD_VADAGAM,VADAGAM,Vadagam,secondary_side,fried_side,true,"Vadagam, curated as a fried side side or accompaniment.",active
+SD_NYLON_SEV,NYLON_SEV,Nylon Sev,optional_add_on,topping,true,"Nylon Sev, curated as a topping side or accompaniment.",active
+SD_CHAAT_MASALA,CHAAT_MASALA,Chaat Masala,optional_add_on,topping,true,"Chaat Masala, curated as a topping side or accompaniment.",active
+SD_TOMATO_KETCHUP,TOMATO_KETCHUP,Tomato Ketchup,optional_add_on,sauce,true,"Tomato Ketchup, curated as a sauce side or accompaniment.",active
+SD_MAYONNAISE,MAYONNAISE,Mayonnaise,optional_add_on,sauce,true,"Mayonnaise, curated as a sauce side or accompaniment.",active
+SD_MINT_MAYO,MINT_MAYO,Mint Mayonnaise,optional_add_on,sauce,true,"Mint Mayonnaise, curated as a sauce side or accompaniment.",active
+SD_COLESLAW,COLESLAW,Coleslaw,secondary_side,salad,true,"Coleslaw, curated as a salad side or accompaniment.",active
+SD_FRENCH_FRIES,FRENCH_FRIES,French Fries,secondary_side,fried_side,true,"French Fries, curated as a fried side side or accompaniment.",active
+SD_GARLIC_BREAD,GARLIC_BREAD,Garlic Bread,secondary_side,bread_side,true,"Garlic Bread, curated as a bread side side or accompaniment.",active
+SD_SWEET_COCONUT_MILK,SWEET_COCONUT_MILK,Sweetened Coconut Milk,secondary_side,sweet_accompaniment,true,"Sweetened Coconut Milk, curated as a sweet accompaniment side or accompaniment.",active

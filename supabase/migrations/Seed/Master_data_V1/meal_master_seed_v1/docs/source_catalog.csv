@@ -1,0 +1,8 @@
+﻿source_id,source_name,source_url,used_for,accessed_on
+SRC_TN_DISTRICTS,Government of Tamil Nadu - TN Districts,https://lokbhavan.tn.gov.in/districts-of-tamil-nadu/,Official district display names and district-level scope,2026-08-05
+SRC_TN_TOURISM_OVERVIEW,Tamil Nadu Tourism - Tamil Nadu Overview,https://www.tamilnadutourism.tn.gov.in/img/ebrochure/Tamil%20Nadu%20-%20An%20overview.pdf,Core Tamil breakfast patterns and named regional dishes,2026-08-05
+SRC_INCREDIBLE_TN_CUISINE,Incredible India - Chennai and Tamil Nadu cuisine guide,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Regional cuisine taxonomy and Tamil dish examples,2026-08-05
+SRC_INCREDIBLE_MADURAI,Incredible India - Must-eat local dishes in Madurai,https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/must-eat-local-dishes-in-madurai,"Parotta, kari dosa and regional pairing references",2026-08-05
+SRC_VEGRECIPES_SOUTH,Dassana Veg Recipes - South Indian collection and serving notes,https://www.vegrecipesofindia.com/recipes/south-indian-recipes/,Cross-checking common vegetarian pairings such as appam/stew and idiyappam/kurma,2026-08-05
+SRC_SWASTHI_SAMBAR,Swasthi Recipes - Sambar serving combinations,https://www.indianhealthyrecipes.com/andhra-sambar-recipe-how-to-make-south-indian-sambar/,"Cross-checking idli, vada and dosa with sambar",2026-08-05
+SRC_ICMR_NIN_DGI,ICMR-NIN Dietary Guidelines for Indians 2024,https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf,Guardrails: no disease-safe claims; diversity and ingredient-based nutrition proxies only,2026-08-05

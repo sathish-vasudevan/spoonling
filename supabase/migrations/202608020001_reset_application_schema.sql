@@ -1,0 +1,86 @@
+begin;
+
+-- Application RPCs and helper functions from the legacy prototypes.
+drop function if exists public.update_attempt_sides(uuid,text,bigint,jsonb);
+drop function if exists public.update_recommendation_outcome(uuid,text,bigint,varchar,varchar);
+drop function if exists public.upgrade_anonymous_profile_to_registered(uuid,text,uuid);
+drop function if exists public.replace_session_cuisine_selections(uuid,text,uuid[]);
+drop function if exists public.recalculate_user_cuisine_preference(uuid,uuid);
+drop function if exists public.recalculate_all_user_cuisine_preferences();
+drop function if exists public.profile_merge_plan(uuid,uuid);
+drop function if exists public.create_recommendation_attempt(uuid,text,uuid,uuid,uuid,numeric,jsonb,uuid[]);
+drop function if exists public.create_anonymous_profile_and_session(text,timestamptz);
+drop function if exists public.assert_session_owner(uuid,text);
+
+-- Application-owned tables, in reverse dependency order. No managed schema is touched.
+drop table if exists public.consent_log;
+drop table if exists public.privacy_request;
+drop table if exists public.audit_log;
+drop table if exists public.event_inbox;
+drop table if exists public.event_outbox;
+drop table if exists public.data_import_record;
+drop table if exists public.data_import_batch;
+drop table if exists public.admin_data_review_queue;
+drop table if exists public.food_media_asset;
+drop table if exists public.recommendation_model_config;
+drop table if exists public.district_base_side_popularity;
+drop table if exists public.district_cuisine_popularity;
+drop table if exists public.profile_cuisine_preference;
+drop table if exists public.profile_meal_learning;
+drop table if exists public.meal_interaction_log;
+drop table if exists public.meal_history_side;
+drop table if exists public.meal_history_log;
+drop table if exists public.meal_recommendation_side;
+drop table if exists public.meal_recommendation;
+drop table if exists public.side_tag_mapping;
+drop table if exists public.meal_base_tag_mapping;
+drop table if exists public.meal_tag_master;
+drop table if exists public.meal_base_slot_mapping;
+drop table if exists public.base_side_slot_rule;
+drop table if exists public.meal_base_cuisine_mapping;
+drop table if exists public.side_cuisine_mapping;
+drop table if exists public.base_side_affinity;
+drop table if exists public.location_cuisine_mapping;
+drop table if exists public.city_district_mapping;
+drop table if exists public.session_cuisine_selection;
+drop table if exists public.recommendation_attempt_side;
+drop table if exists public.recommendation_attempt_log;
+drop table if exists public.user_cuisine_preference;
+drop table if exists public.session_meal_learning;
+drop table if exists public.session_preference_flags;
+drop table if exists public.session_meal_preferences;
+drop table if exists public.anonymous_sessions;
+drop table if exists public.anonymous_sessions_legacy;
+drop table if exists public.user_profile;
+drop table if exists public.app_profile;
+drop table if exists public.side_master;
+drop table if exists public.meal_base_master;
+drop table if exists public.cuisine_master;
+drop table if exists public.location_master;
+
+-- Original application prototype and postponed experimental tables.
+drop table if exists public.meal_history_log;
+drop table if exists public.meal_interaction_log;
+drop table if exists public.session_meal_learning;
+drop table if exists public.session_preference_flags;
+drop table if exists public.session_meal_preferences;
+drop table if exists public.profile_base_side_preference;
+drop table if exists public.side_slot_mapping;
+drop table if exists public.profile_tag_preference;
+drop table if exists public.profile_default_preference;
+drop table if exists public.recommendation_experiment_assignment;
+drop table if exists public.meal_base_alias;
+drop table if exists public.side_alias;
+drop table if exists public.meal_base_allergen_mapping;
+drop table if exists public.side_allergen_mapping;
+drop table if exists public.allergen_master;
+drop table if exists public.saved_meal_side;
+drop table if exists public.saved_meal;
+drop table if exists public.recommendation_feedback;
+drop table if exists public.meal_embedding;
+drop table if exists public.profile_taste_embedding;
+drop table if exists public.meals_inventory;
+drop table if exists public.locations_cuisine_mapping;
+
+drop function if exists public.set_updated_at();
+commit;

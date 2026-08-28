@@ -1,0 +1,50 @@
+country,state_province,locality_city,local_cuisines,adopted_cuisines,regionally_trending,updated_at
+United States,New York,New York City,"[""Italian-American"",""New American""]","[""Chinese"",""Mexican"",""Japanese"",""Mediterranean"",""Italian""]","[""Rainbow Bagels"",""Ramen Burger"",""Cronut""]",2026-07-05 15:42:47+05:30
+United States,Texas,Austin,"[""Texan"",""Tex-Mex""]","[""Mexican"",""American BBQ"",""Thai"",""Italian"",""Japanese""]","[""Frozen Margarita Popsicle"",""Donut Breakfast Taco""]",2026-07-05 15:42:47+05:30
+United States,California,Los Angeles,"[""California Fusion"",""Mexican-American""]","[""Korean"",""Mexican"",""Japanese"",""Mediterranean"",""Italian""]","[""Korean Corn Dog"",""Ube Donuts""]",2026-07-05 15:42:47+05:30
+United States,Florida,Miami,"[""Cuban-American"",""Caribbean""]","[""Mexican"",""Italian"",""Japanese"",""American""]","[""Sushi Burrito"",""Mango Chamoy""]",2026-07-05 15:42:47+05:30
+United States,Illinois,Chicago,"[""Midwestern"",""Polish-American""]","[""Italian"",""Mexican"",""Greek"",""Asian Fusion"",""Barbecue""]","[""Freakshake"",""Deep-Dish Waffle""]",2026-07-05 15:42:47+05:30
+United States,California,San Francisco,"[""Californian"",""Asian Fusion""]","[""Chinese"",""Japanese"",""Mexican"",""Italian"",""Vietnamese""]","[""Matcha Latte"",""Nitro Coffee""]",2026-07-05 15:42:47+05:30
+Brazil,São Paulo,São Paulo,"[""Paulista""]","[""Japanese"",""Italian"",""Chinese"",""American""]","[""Pistachio Kunafa Croissant"",""Chocolate Pho""]",2026-07-05 15:42:47+05:30
+Brazil,Rio de Janeiro,Rio de Janeiro,"[""Carioca""]","[""Italian"",""French"",""Japanese"",""Chinese""]","[""Brigadeiro Donut"",""Coconut Latte""]",2026-07-05 15:42:47+05:30
+Brazil,Minas Gerais,Belo Horizonte,"[""Mineira""]","[""Italian"",""Chinese"",""Argentinian""]","[""Pamonha Pasta"",""Café de Minas Cookie""]",2026-07-05 15:42:47+05:30
+Brazil,Bahia,Salvador,"[""Baiana""]","[""Italian"",""Chinese"",""American""]","[""Moqueca Pizza"",""Acarajé Taco""]",2026-07-05 15:42:47+05:30
+Brazil,Rio Grande do Sul,Porto Alegre,"[""Gaúcha""]","[""Argentinian"",""Italian"",""Chinese""]","[""Chimarrão Latte"",""Churrasco Taco""]",2026-07-05 15:42:47+05:30
+India,Andhra Pradesh,Andhra Pradesh,"[""Coastal Andhra"",""Rayalaseema""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Andhra Pradesh,Hyderabad,"[""Hyderabadi"",""Telangana""]","[""Chinese"",""Italian"",""North Indian"",""Middle Eastern""]","[""Quinoa Hyderabadi Biryani"",""Maple Paan Kulfi""]",2026-07-05 15:42:47+05:30
+India,Arunachal Pradesh,Arunachal Pradesh,"[""Arunachali"",""Monpa""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Assam,Assam,"[""Assamese""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Bihar,Bihar,"[""Magahi"",""Bhojpuri"",""Mithila"",""Angika""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Chhattisgarh,Chhattisgarh,"[""Chhattisgarhi""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Goa,Goa,"[""Goan"",""Saraswat""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Gujarat,Gujarat,"[""Gujarati"",""Kathiawadi"",""Kutchi"",""Surti""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Haryana,Haryana,"[""Haryanvi""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Himachal Pradesh,Himachal Pradesh,"[""Himachali""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Jharkhand,Jharkhand,"[""Jharkhandi""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Karnataka,Karnataka,"[""Udupi"",""Mangalorean"",""Kodava"",""Mysore"",""Malnad"",""North Karnataka""]","[""Chinese"",""Italian"",""North Indian"",""Thai""]",[],2026-07-05 15:42:47+05:30
+India,Karnataka,Bengaluru,"[""Udupi"",""Mangalorean"",""Kodava"",""Mysore"",""Malnad"",""North Karnataka""]","[""North Indian"",""Chinese"",""Italian"",""Thai""]","[""Ragi Dosa Donut"",""Spiced Chai Gelato""]",2026-07-05 15:42:47+05:30
+India,Kerala,Kerala,"[""Malabar"",""Travancore"",""Central Kerala"",""Syrian Christian""]","[""North Indian"",""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Madhya Pradesh,Madhya Pradesh,"[""Malwa"",""Bundelkhand"",""Baghelkhand""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Maharashtra,Maharashtra,"[""Maharashtrian"",""Malvani"",""Konkan"",""Khandeshi"",""Kolhapuri"",""Vidarbha""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Maharashtra,Mumbai,"[""Maharashtrian"",""Malvani"",""Konkan"",""Khandeshi"",""Kolhapuri"",""Vidarbha""]","[""Italian"",""Chinese"",""American"",""Middle Eastern""]","[""Pav Bhaji Fondue"",""Vada Pav Slider""]",2026-07-05 15:42:47+05:30
+India,Manipur,Manipur,"[""Manipuri""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Meghalaya,Meghalaya,"[""Khasi"",""Garo""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Mizoram,Mizoram,"[""Mizo""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Nagaland,Nagaland,"[""Naga""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Odisha,Odisha,"[""Odia""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Punjab,Punjab,"[""Punjabi""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Rajasthan,Rajasthan,"[""Marwari"",""Mewari"",""Shekhawati""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Tamil Nadu,Tamil Nadu,"[""Chettinad"",""Kongunadu"",""Nanjil Nadu"",""Arcot"",""Ambur"",""Madurai"",""Tirunelveli""]","[""Chinese"",""North Indian"",""Italian"",""Thai""]",[],2026-07-05 15:42:47+05:30
+India,Tamil Nadu,Chennai,"[""Chettinad"",""Kongunadu"",""Nanjil Nadu"",""Arcot"",""Ambur"",""Madurai"",""Tirunelveli""]","[""North Indian"",""Chinese"",""Italian"",""Thai""]","[""Kozhikode Biriyani Taco"",""Idli Burrito""]",2026-07-05 15:42:47+05:30
+India,Telangana,Telangana,"[""Telangana"",""Hyderabadi""]","[""Chinese"",""Italian"",""North Indian"",""Middle Eastern""]",[],2026-07-05 15:42:47+05:30
+India,Telangana,Hyderabad,"[""Telangana"",""Hyderabadi""]","[""Chinese"",""Italian"",""North Indian"",""Middle Eastern""]","[""Quinoa Hyderabadi Biryani"",""Maple Paan Kulfi""]",2026-07-05 15:42:47+05:30
+India,Uttar Pradesh,Uttar Pradesh,"[""Awadhi"",""Mughlai"",""Braj"",""Purvanchal""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Uttarakhand,Uttarakhand,"[""Garhwali"",""Kumaoni""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,West Bengal,West Bengal,"[""Bengali""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,West Bengal,Kolkata,"[""Bengali""]","[""Chinese"",""Mughlai"",""Italian"",""Thai""]","[""Rasgulla Cheesecake"",""Chaat Parfait""]",2026-07-05 15:42:47+05:30
+India,Andaman and Nicobar Islands,Andaman and Nicobar Islands,"[""Andamanese""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Chandigarh,Chandigarh,"[""Punjabi""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Dadra and Nagar Haveli and Daman & Diu,Dadra and Nagar Haveli and Daman & Diu,"[""Gujarati"",""Maharashtrian""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Delhi,Delhi,"[""Delhi"",""Mughlai"",""Awadhi"",""Punjabi""]","[""Italian"",""Chinese"",""American"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Lakshadweep,Lakshadweep,"[""Malabari"",""Seafood""]","[""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30
+India,Puducherry,Puducherry,"[""French Creole"",""Tamil"",""Telugu""]","[""French"",""Chinese"",""Italian"",""Continental""]",[],2026-07-05 15:42:47+05:30

@@ -1,0 +1,8 @@
+table,rows,columns,file
+anonymous_sessions,13,4,anonymous_sessions.csv
+locations_cuisine_mapping,24,8,locations_cuisine_mapping.csv
+meal_history_log,0,5,meal_history_log.csv
+meal_interaction_log,73,7,meal_interaction_log.csv
+meals_inventory,3360,16,meals_inventory.csv
+session_meal_learning,44,6,session_meal_learning.csv
+session_preference_flags,0,5,session_preference_flags.csv

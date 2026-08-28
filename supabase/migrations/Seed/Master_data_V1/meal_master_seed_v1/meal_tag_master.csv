@@ -1,0 +1,21 @@
+﻿tag_id,tag_code,tag_name,tag_category,value_type,description,status
+TAG_VEGETARIAN,VEGETARIAN,Vegetarian,dietary,boolean,"Contains no meat, fish or egg in the canonical preparation.",active
+TAG_NON_VEGETARIAN,NON_VEGETARIAN,Non-Vegetarian,dietary,boolean,"Contains meat, fish or egg in the canonical preparation.",active
+TAG_CONTAINS_EGG,CONTAINS_EGG,Contains Egg,dietary,boolean,Canonical preparation contains egg.,active
+TAG_LIGHT_MEAL,LIGHT_MEAL,Light Meal,meal_character,score,Editorial estimate of relative meal lightness; not a medical claim.,active
+TAG_HEAVY_MEAL,HEAVY_MEAL,Heavy Meal,meal_character,score,Editorial estimate of relative meal heaviness.,active
+TAG_CHILD_FRIENDLY,CHILD_FRIENDLY,Child Friendly,audience,score,Editorial suitability estimate for children; user preference should override.,active
+TAG_SENIOR_FRIENDLY,SENIOR_FRIENDLY,Senior Friendly,audience,score,Editorial suitability estimate for seniors; not medical guidance.,active
+TAG_SPICY,SPICY,Spicy,taste,score,Typical spice intensity in a common preparation.,active
+TAG_MILD,MILD,Mild,taste,score,Typical mildness in a common preparation.,active
+TAG_COMFORT_FOOD,COMFORT_FOOD,Comfort Food,experience,score,Commonly perceived as familiar or comforting.,active
+TAG_ECONOMICAL,ECONOMICAL,Economical,cost,score,Relative affordability in home or common local retail contexts.,active
+TAG_QUICK_PREP,QUICK_PREP,Quick Preparation,preparation,score,Can commonly be prepared or assembled quickly.,active
+TAG_HIGH_PROTEIN_POTENTIAL,HIGH_PROTEIN_POTENTIAL,Higher Protein Potential,nutrition_proxy,score,Ingredient-based potential only; recipe and serving size determine actual protein.,active
+TAG_FIBER_RICH_POTENTIAL,FIBER_RICH_POTENTIAL,Fibre-Rich Potential,nutrition_proxy,score,Ingredient-based potential only; recipe and serving size determine actual fibre.,active
+TAG_FERMENTED,FERMENTED,Fermented,preparation,boolean,Canonical preparation commonly uses fermentation.,active
+TAG_STEAMED,STEAMED,Steamed,preparation,boolean,Canonical preparation is primarily steamed.,active
+TAG_FRIED,FRIED,Fried,preparation,boolean,Canonical preparation includes shallow or deep frying.,active
+TAG_ONE_POT,ONE_POT,One-Pot,preparation,boolean,Commonly prepared or served as a combined one-pot dish.,active
+TAG_PORTABLE,PORTABLE,Portable,occasion,score,"Commonly practical for takeaway, lunchbox or travel.",active
+TAG_FESTIVAL_SPECIAL,FESTIVAL_SPECIAL,Festival / Occasion Special,occasion,score,"Commonly associated with festivals, ceremonies or special occasions.",active

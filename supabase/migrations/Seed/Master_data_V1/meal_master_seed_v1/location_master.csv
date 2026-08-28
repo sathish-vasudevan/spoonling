@@ -1,0 +1,5 @@
+﻿location_id,district_code,district_name,state_code,state_name,country_code,reference_latitude,reference_longitude,status
+DIST_TN_CHENNAI,TN_CHENNAI,Chennai,TN,Tamil Nadu,IN,13.0827,80.2707,active
+DIST_TN_TIRUVALLUR,TN_TIRUVALLUR,Tiruvallur,TN,Tamil Nadu,IN,13.1439,79.9089,active
+DIST_TN_KANCHEEPURAM,TN_KANCHEEPURAM,Kancheepuram,TN,Tamil Nadu,IN,12.8185,79.6947,active
+DIST_TN_CHENGALPATTU,TN_CHENGALPATTU,Chengalpattu,TN,Tamil Nadu,IN,12.6819,79.9888,active

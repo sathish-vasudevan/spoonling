@@ -1,0 +1,15 @@
+﻿cuisine_id,cuisine_code,cuisine_name,parent_cuisine_id,cuisine_scope,description,status
+CUI_TN_HOME,TAMIL_HOME,Tamil Home-style,,regional,"Everyday Tamil Nadu home-style meals, rice dishes, gravies and vegetable sides.",active
+CUI_TN_TIFFIN,TAMIL_TIFFIN,Tamil Tiffin,CUI_TN_HOME,subregional,"Tamil breakfast and dinner tiffin dishes such as idli, dosa, pongal and vada.",active
+CUI_TAMIL_TEMPLE,TAMIL_TEMPLE,Tamil Temple Cuisine,CUI_TN_HOME,tradition,"Temple-associated vegetarian preparations such as puliyodarai, pongal and sundal.",active
+CUI_CHETTINAD,CHETTINAD,Chettinad,CUI_TN_HOME,subregional,Chettinad preparations characterised by freshly ground spices and robust gravies.,active
+CUI_KONGUNADU,KONGUNADU,Kongunadu,CUI_TN_HOME,subregional,"Western Tamil Nadu cuisine featuring millets, rice-lentil dishes, pepper and coconut.",active
+CUI_TAMIL_MUSLIM,TAMIL_MUSLIM,Tamil Muslim,CUI_TN_HOME,tradition,"Tamil Muslim culinary tradition including regional biryanis, kuska and meat gravies.",active
+CUI_ANDHRA,ANDHRA_TELUGU,Andhra / Telugu,,regional,"Andhra and Telugu-style tiffin, rice and spicy accompaniment traditions.",active
+CUI_KERALA,KERALA,Kerala,,regional,"Kerala-style appam, puttu, stew, kadala curry and coconut-forward preparations.",active
+CUI_KARNATAKA,KARNATAKA_UDUPI,Karnataka / Udupi,,regional,"Karnataka and Udupi tiffin, rice bath and sagu traditions.",active
+CUI_NORTH_INDIAN,NORTH_INDIAN,North Indian,,regional,"North Indian breads, dals, paneer gravies, chole and rice combinations.",active
+CUI_MUGHLAI_BIRYANI,MUGHLAI_BIRYANI,Mughlai & Biryani,,cross_regional,"Biryani, pulao and rich meat or paneer rice preparations commonly available in the operating districts.",active
+CUI_INDO_CHINESE,INDO_CHINESE,Indo-Chinese,,fusion,"Indian-style fried rice, noodles, Manchurian and chilli gravies.",active
+CUI_CONTINENTAL,CONTINENTAL,Continental / Café,,global,"Common café-style pasta, sandwiches and light western-format meals.",active
+CUI_STREET_CHAAT,STREET_CHAAT,Indian Street Food & Chaat,,cross_regional,"Popular Indian snacks, chaat and quick street-food formats.",active

@@ -1,0 +1,35 @@
+﻿loop,check_name,status,severity,details
+2_final,location_master_pk_unique,PASS,error,4 rows; 4 unique keys
+2_final,cuisine_master_pk_unique,PASS,error,14 rows; 14 unique keys
+2_final,meal_base_master_pk_unique,PASS,error,160 rows; 160 unique keys
+2_final,side_master_pk_unique,PASS,error,151 rows; 151 unique keys
+2_final,meal_tag_master_pk_unique,PASS,error,20 rows; 20 unique keys
+2_final,base_side_slot_rule_pk_unique,PASS,error,93 rows; 93 unique keys
+2_final,id_format,PASS,error,All master IDs use uppercase underscore format.
+2_final,base_cuisine_fk,PASS,error,270 mapping rows
+2_final,side_cuisine_fk,PASS,error,328 mapping rows
+2_final,location_cuisine_fk,PASS,error,56 mapping rows
+2_final,base_slot_fk,PASS,error,321 slot rows
+2_final,base_tag_fk,PASS,error,631 tag rows
+2_final,side_tag_fk,PASS,error,485 tag rows
+2_final,affinity_fk,PASS,error,862 affinity rows
+2_final,slot_rule_fk,PASS,error,93 rule rows
+2_final,every_base_has_cuisine,PASS,error,Every meal base has at least one cuisine mapping.
+2_final,every_base_has_slot,PASS,error,Every meal base has at least one meal-slot mapping.
+2_final,every_base_has_affinity,PASS,error,Every meal base has at least one side affinity.
+2_final,every_side_has_cuisine,PASS,error,Every side has at least one cuisine mapping.
+2_final,side_usage_coverage,PASS,warning,0 sides are currently not used by a base affinity; acceptable ceiling is 12.
+2_final,affinity_score_range,PASS,error,All affinity scores are within 0-100.
+2_final,mapping_score_range,PASS,error,All mapping scores are within 0-100.
+2_final,tag_score_range,PASS,error,All tag values are within 0-100.
+2_final,context_mode_enum,PASS,error,All context modes use the agreed home/outside/either vocabulary.
+2_final,meal_slot_enum,PASS,error,All meal slots use the MVP vocabulary.
+2_final,affinity_unique,PASS,error,No duplicate base-side affinity keys remain.
+2_final,base_cuisine_unique,PASS,error,No duplicate base-cuisine mappings.
+2_final,side_cuisine_unique,PASS,error,No duplicate side-cuisine mappings.
+2_final,max_two_default_sides,PASS,error,No base has more than two default sides.
+2_final,vegetarian_default_integrity,PASS,error,Vegetarian bases have no non-vegetarian default side.
+2_final,base_diet_tag_consistency,PASS,error,Base vegetarian flags agree with dietary tags.
+2_final,side_diet_tag_consistency,PASS,error,Side vegetarian flags agree with dietary tags.
+2_final,district_only_geography,PASS,error,"Only Chennai, Tiruvallur, Kancheepuram and Chengalpattu district records are included."
+2_final,no_media_assets,PASS,error,No food media asset data is sourced in this release.

@@ -1,0 +1,37 @@
+{
+  "package_version": "v1.0.0",
+  "generated_on": "2026-08-05",
+  "geography_level": "district",
+  "districts": [
+    "Chennai",
+    "Tiruvallur",
+    "Kancheepuram",
+    "Chengalpattu"
+  ],
+  "meal_slots": [
+    "breakfast",
+    "lunch",
+    "evening_snack",
+    "dinner"
+  ],
+  "context_modes": [
+    "home",
+    "outside",
+    "either"
+  ],
+  "score_scale": "0-100",
+  "status_values": [
+    "active",
+    "inactive",
+    "draft"
+  ],
+  "boolean_serialization": "true/false lowercase",
+  "excluded": [
+    "city_district_mapping",
+    "food_media_asset"
+  ],
+  "notes": [
+    "Nutrition-related tags are editorial ingredient-based potentials, not medical or quantified nutrient claims.",
+    "The package is designed for upsert loading. Compare the CSV headers against the deployed Supabase schema before executing writes."
+  ]
+}

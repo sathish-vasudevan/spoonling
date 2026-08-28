@@ -1,0 +1,14 @@
+﻿load_order,file_name,target_table,row_count,load_action,blocking_dependencies
+1,location_master.csv,location_master,4,upsert,
+2,cuisine_master.csv,cuisine_master,14,upsert,
+3,meal_tag_master.csv,meal_tag_master,20,upsert,
+4,meal_base_master.csv,meal_base_master,160,upsert,
+5,side_master.csv,side_master,151,upsert,
+6,location_cuisine_mapping.csv,location_cuisine_mapping,56,upsert,"location_master,cuisine_master"
+7,meal_base_cuisine_mapping.csv,meal_base_cuisine_mapping,270,upsert,"meal_base_master,cuisine_master"
+8,side_cuisine_mapping.csv,side_cuisine_mapping,328,upsert,"side_master,cuisine_master"
+9,meal_base_slot_mapping.csv,meal_base_slot_mapping,321,upsert,meal_base_master
+10,meal_base_tag_mapping.csv,meal_base_tag_mapping,631,upsert,"meal_base_master,meal_tag_master"
+11,side_tag_mapping.csv,side_tag_mapping,485,upsert,"side_master,meal_tag_master"
+12,base_side_affinity.csv,base_side_affinity,862,upsert,"meal_base_master,side_master"
+13,base_side_slot_rule.csv,base_side_slot_rule,93,upsert,"meal_base_master,side_master"

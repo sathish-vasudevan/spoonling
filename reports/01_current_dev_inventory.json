@@ -1,0 +1,1388 @@
+{
+  "projectRef": "zaggwdmnoebtjediykhl",
+  "inspectedAt": "2026-08-05T11:12:07.931Z",
+  "database": {
+    "database": "postgres",
+    "db_user": "postgres",
+    "server_version": "PostgreSQL 17.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.0, 64-bit"
+  },
+  "tables": [
+    {
+      "name": "admin_data_review_queue",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "anonymous_sessions",
+      "estimated_rows": "0",
+      "total_bytes": "8192",
+      "actual_rows": 0
+    },
+    {
+      "name": "app_profile",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "audit_log",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "base_side_affinity",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "base_side_slot_rule",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "city_district_mapping",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "consent_log",
+      "estimated_rows": "0",
+      "total_bytes": "8192",
+      "actual_rows": 0
+    },
+    {
+      "name": "cuisine_master",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "data_import_batch",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "data_import_record",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "district_base_side_popularity",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "district_cuisine_popularity",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "event_inbox",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "event_outbox",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "food_media_asset",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "location_cuisine_mapping",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "location_master",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_base_cuisine_mapping",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_base_master",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_base_slot_mapping",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_base_tag_mapping",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_history_log",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_history_side",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_interaction_log",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_recommendation",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_recommendation_side",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "meal_tag_master",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "privacy_request",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "profile_cuisine_preference",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "profile_meal_learning",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "recommendation_model_config",
+      "estimated_rows": "0",
+      "total_bytes": "32768",
+      "actual_rows": 0
+    },
+    {
+      "name": "side_cuisine_mapping",
+      "estimated_rows": "0",
+      "total_bytes": "24576",
+      "actual_rows": 0
+    },
+    {
+      "name": "side_master",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    },
+    {
+      "name": "side_tag_mapping",
+      "estimated_rows": "0",
+      "total_bytes": "16384",
+      "actual_rows": 0
+    }
+  ],
+  "views": [],
+  "functions": [
+    {
+      "signature": "set_updated_at()",
+      "definition": "CREATE OR REPLACE FUNCTION public.set_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO ''\nAS $function$ begin new.updated_at=now(); return new; end $function$\n"
+    }
+  ],
+  "triggers": [
+    {
+      "table_name": "admin_data_review_queue",
+      "name": "admin_data_review_queue_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "app_profile",
+      "name": "app_profile_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "base_side_affinity",
+      "name": "base_side_affinity_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "base_side_slot_rule",
+      "name": "base_side_slot_rule_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "city_district_mapping",
+      "name": "city_district_mapping_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "cuisine_master",
+      "name": "cuisine_master_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "data_import_batch",
+      "name": "data_import_batch_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "data_import_record",
+      "name": "data_import_record_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "district_base_side_popularity",
+      "name": "district_base_side_popularity_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "district_cuisine_popularity",
+      "name": "district_cuisine_popularity_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "event_inbox",
+      "name": "event_inbox_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "food_media_asset",
+      "name": "food_media_asset_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "location_cuisine_mapping",
+      "name": "location_cuisine_mapping_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "location_master",
+      "name": "location_master_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "meal_base_cuisine_mapping",
+      "name": "meal_base_cuisine_mapping_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "meal_base_master",
+      "name": "meal_base_master_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "meal_base_slot_mapping",
+      "name": "meal_base_slot_mapping_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "meal_base_tag_mapping",
+      "name": "meal_base_tag_mapping_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "meal_tag_master",
+      "name": "meal_tag_master_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "privacy_request",
+      "name": "privacy_request_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "profile_cuisine_preference",
+      "name": "profile_cuisine_preference_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "profile_meal_learning",
+      "name": "profile_meal_learning_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "recommendation_model_config",
+      "name": "recommendation_model_config_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "side_cuisine_mapping",
+      "name": "side_cuisine_mapping_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "side_master",
+      "name": "side_master_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    },
+    {
+      "table_name": "side_tag_mapping",
+      "name": "side_tag_mapping_set_updated_at",
+      "timing": "BEFORE",
+      "event": "UPDATE",
+      "statement": "EXECUTE FUNCTION set_updated_at()"
+    }
+  ],
+  "sequences": [],
+  "enumTypes": [],
+  "indexes": [
+    {
+      "table_name": "admin_data_review_queue",
+      "name": "admin_data_review_queue_pkey",
+      "definition": "CREATE UNIQUE INDEX admin_data_review_queue_pkey ON public.admin_data_review_queue USING btree (review_id)"
+    },
+    {
+      "table_name": "admin_data_review_queue",
+      "name": "review_queue_status_idx",
+      "definition": "CREATE INDEX review_queue_status_idx ON public.admin_data_review_queue USING btree (review_status, created_at)"
+    },
+    {
+      "table_name": "anonymous_sessions",
+      "name": "anonymous_sessions_pkey",
+      "definition": "CREATE UNIQUE INDEX anonymous_sessions_pkey ON public.anonymous_sessions USING btree (session_token)"
+    },
+    {
+      "table_name": "app_profile",
+      "name": "app_profile_auth_user_id_key",
+      "definition": "CREATE UNIQUE INDEX app_profile_auth_user_id_key ON public.app_profile USING btree (auth_user_id)"
+    },
+    {
+      "table_name": "app_profile",
+      "name": "app_profile_pkey",
+      "definition": "CREATE UNIQUE INDEX app_profile_pkey ON public.app_profile USING btree (profile_id)"
+    },
+    {
+      "table_name": "audit_log",
+      "name": "audit_entity_created_idx",
+      "definition": "CREATE INDEX audit_entity_created_idx ON public.audit_log USING btree (entity_type, entity_id, created_at DESC)"
+    },
+    {
+      "table_name": "audit_log",
+      "name": "audit_log_pkey",
+      "definition": "CREATE UNIQUE INDEX audit_log_pkey ON public.audit_log USING btree (audit_id)"
+    },
+    {
+      "table_name": "base_side_affinity",
+      "name": "affinity_recommend_idx",
+      "definition": "CREATE INDEX affinity_recommend_idx ON public.base_side_affinity USING btree (base_id, is_active, quality_status, affinity_score DESC)"
+    },
+    {
+      "table_name": "base_side_affinity",
+      "name": "base_side_affinity_base_id_side_id_key",
+      "definition": "CREATE UNIQUE INDEX base_side_affinity_base_id_side_id_key ON public.base_side_affinity USING btree (base_id, side_id)"
+    },
+    {
+      "table_name": "base_side_affinity",
+      "name": "base_side_affinity_pkey",
+      "definition": "CREATE UNIQUE INDEX base_side_affinity_pkey ON public.base_side_affinity USING btree (affinity_id)"
+    },
+    {
+      "table_name": "base_side_slot_rule",
+      "name": "base_side_slot_rule_base_id_side_category_key",
+      "definition": "CREATE UNIQUE INDEX base_side_slot_rule_base_id_side_category_key ON public.base_side_slot_rule USING btree (base_id, side_category)"
+    },
+    {
+      "table_name": "base_side_slot_rule",
+      "name": "base_side_slot_rule_pkey",
+      "definition": "CREATE UNIQUE INDEX base_side_slot_rule_pkey ON public.base_side_slot_rule USING btree (slot_rule_id)"
+    },
+    {
+      "table_name": "city_district_mapping",
+      "name": "city_district_mapping_city_idx",
+      "definition": "CREATE INDEX city_district_mapping_city_idx ON public.city_district_mapping USING btree (city_name)"
+    },
+    {
+      "table_name": "city_district_mapping",
+      "name": "city_district_mapping_city_name_district_location_id_key",
+      "definition": "CREATE UNIQUE INDEX city_district_mapping_city_name_district_location_id_key ON public.city_district_mapping USING btree (city_name, district_location_id)"
+    },
+    {
+      "table_name": "city_district_mapping",
+      "name": "city_district_mapping_pkey",
+      "definition": "CREATE UNIQUE INDEX city_district_mapping_pkey ON public.city_district_mapping USING btree (mapping_id)"
+    },
+    {
+      "table_name": "consent_log",
+      "name": "consent_log_pkey",
+      "definition": "CREATE UNIQUE INDEX consent_log_pkey ON public.consent_log USING btree (consent_id)"
+    },
+    {
+      "table_name": "cuisine_master",
+      "name": "cuisine_master_name_ci_uidx",
+      "definition": "CREATE UNIQUE INDEX cuisine_master_name_ci_uidx ON public.cuisine_master USING btree (lower((cuisine_name)::text))"
+    },
+    {
+      "table_name": "cuisine_master",
+      "name": "cuisine_master_pkey",
+      "definition": "CREATE UNIQUE INDEX cuisine_master_pkey ON public.cuisine_master USING btree (cuisine_id)"
+    },
+    {
+      "table_name": "data_import_batch",
+      "name": "data_import_batch_pkey",
+      "definition": "CREATE UNIQUE INDEX data_import_batch_pkey ON public.data_import_batch USING btree (batch_id)"
+    },
+    {
+      "table_name": "data_import_record",
+      "name": "data_import_record_pkey",
+      "definition": "CREATE UNIQUE INDEX data_import_record_pkey ON public.data_import_record USING btree (import_record_id)"
+    },
+    {
+      "table_name": "district_base_side_popularity",
+      "name": "district_base_side_popularity_district_location_id_base_id__key",
+      "definition": "CREATE UNIQUE INDEX district_base_side_popularity_district_location_id_base_id__key ON public.district_base_side_popularity USING btree (district_location_id, base_id, side_id)"
+    },
+    {
+      "table_name": "district_base_side_popularity",
+      "name": "district_base_side_popularity_pkey",
+      "definition": "CREATE UNIQUE INDEX district_base_side_popularity_pkey ON public.district_base_side_popularity USING btree (popularity_id)"
+    },
+    {
+      "table_name": "district_base_side_popularity",
+      "name": "district_pair_score_idx",
+      "definition": "CREATE INDEX district_pair_score_idx ON public.district_base_side_popularity USING btree (district_location_id, base_id, popularity_score DESC)"
+    },
+    {
+      "table_name": "district_cuisine_popularity",
+      "name": "district_cuisine_popularity_district_location_id_cuisine_id_key",
+      "definition": "CREATE UNIQUE INDEX district_cuisine_popularity_district_location_id_cuisine_id_key ON public.district_cuisine_popularity USING btree (district_location_id, cuisine_id)"
+    },
+    {
+      "table_name": "district_cuisine_popularity",
+      "name": "district_cuisine_popularity_pkey",
+      "definition": "CREATE UNIQUE INDEX district_cuisine_popularity_pkey ON public.district_cuisine_popularity USING btree (popularity_id)"
+    },
+    {
+      "table_name": "district_cuisine_popularity",
+      "name": "district_cuisine_score_idx",
+      "definition": "CREATE INDEX district_cuisine_score_idx ON public.district_cuisine_popularity USING btree (district_location_id, popularity_score DESC, trend_score DESC)"
+    },
+    {
+      "table_name": "event_inbox",
+      "name": "event_inbox_event_id_consumer_name_key",
+      "definition": "CREATE UNIQUE INDEX event_inbox_event_id_consumer_name_key ON public.event_inbox USING btree (event_id, consumer_name)"
+    },
+    {
+      "table_name": "event_inbox",
+      "name": "event_inbox_pkey",
+      "definition": "CREATE UNIQUE INDEX event_inbox_pkey ON public.event_inbox USING btree (inbox_id)"
+    },
+    {
+      "table_name": "event_inbox",
+      "name": "event_inbox_processing_idx",
+      "definition": "CREATE INDEX event_inbox_processing_idx ON public.event_inbox USING btree (consumer_name, processing_status, received_at)"
+    },
+    {
+      "table_name": "event_outbox",
+      "name": "event_outbox_pkey",
+      "definition": "CREATE UNIQUE INDEX event_outbox_pkey ON public.event_outbox USING btree (event_id)"
+    },
+    {
+      "table_name": "event_outbox",
+      "name": "event_outbox_processing_idx",
+      "definition": "CREATE INDEX event_outbox_processing_idx ON public.event_outbox USING btree (status, next_retry_at, created_at) WHERE ((status)::text = ANY ((ARRAY['PENDING'::character varying, 'FAILED'::character varying])::text[]))"
+    },
+    {
+      "table_name": "food_media_asset",
+      "name": "food_media_asset_pkey",
+      "definition": "CREATE UNIQUE INDEX food_media_asset_pkey ON public.food_media_asset USING btree (asset_id)"
+    },
+    {
+      "table_name": "food_media_asset",
+      "name": "media_one_primary_base",
+      "definition": "CREATE UNIQUE INDEX media_one_primary_base ON public.food_media_asset USING btree (base_id) WHERE (is_active AND is_primary AND ((entity_type)::text = 'BASE'::text) AND ((asset_type)::text = 'IMAGE'::text))"
+    },
+    {
+      "table_name": "food_media_asset",
+      "name": "media_one_primary_side",
+      "definition": "CREATE UNIQUE INDEX media_one_primary_side ON public.food_media_asset USING btree (side_id) WHERE (is_active AND is_primary AND ((entity_type)::text = 'SIDE'::text) AND ((asset_type)::text = 'IMAGE'::text))"
+    },
+    {
+      "table_name": "location_cuisine_mapping",
+      "name": "location_cuisine_mapping_location_id_cuisine_id_key",
+      "definition": "CREATE UNIQUE INDEX location_cuisine_mapping_location_id_cuisine_id_key ON public.location_cuisine_mapping USING btree (location_id, cuisine_id)"
+    },
+    {
+      "table_name": "location_cuisine_mapping",
+      "name": "location_cuisine_mapping_pkey",
+      "definition": "CREATE UNIQUE INDEX location_cuisine_mapping_pkey ON public.location_cuisine_mapping USING btree (mapping_id)"
+    },
+    {
+      "table_name": "location_cuisine_mapping",
+      "name": "location_cuisine_recommend_idx",
+      "definition": "CREATE INDEX location_cuisine_recommend_idx ON public.location_cuisine_mapping USING btree (location_id, is_active, base_relevance_score DESC)"
+    },
+    {
+      "table_name": "location_master",
+      "name": "location_master_pkey",
+      "definition": "CREATE UNIQUE INDEX location_master_pkey ON public.location_master USING btree (location_id)"
+    },
+    {
+      "table_name": "location_master",
+      "name": "location_master_state_code_district_name_key",
+      "definition": "CREATE UNIQUE INDEX location_master_state_code_district_name_key ON public.location_master USING btree (state_code, district_name)"
+    },
+    {
+      "table_name": "location_master",
+      "name": "location_master_state_district_idx",
+      "definition": "CREATE INDEX location_master_state_district_idx ON public.location_master USING btree (state_code, district_name)"
+    },
+    {
+      "table_name": "meal_base_cuisine_mapping",
+      "name": "base_cuisine_one_primary",
+      "definition": "CREATE UNIQUE INDEX base_cuisine_one_primary ON public.meal_base_cuisine_mapping USING btree (base_id) WHERE (is_active AND is_primary)"
+    },
+    {
+      "table_name": "meal_base_cuisine_mapping",
+      "name": "meal_base_cuisine_mapping_base_id_cuisine_id_key",
+      "definition": "CREATE UNIQUE INDEX meal_base_cuisine_mapping_base_id_cuisine_id_key ON public.meal_base_cuisine_mapping USING btree (base_id, cuisine_id)"
+    },
+    {
+      "table_name": "meal_base_cuisine_mapping",
+      "name": "meal_base_cuisine_mapping_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_base_cuisine_mapping_pkey ON public.meal_base_cuisine_mapping USING btree (mapping_id)"
+    },
+    {
+      "table_name": "meal_base_master",
+      "name": "meal_base_cuisine_status_idx",
+      "definition": "CREATE INDEX meal_base_cuisine_status_idx ON public.meal_base_master USING btree (cuisine_id, is_active, quality_status)"
+    },
+    {
+      "table_name": "meal_base_master",
+      "name": "meal_base_diet_context_idx",
+      "definition": "CREATE INDEX meal_base_diet_context_idx ON public.meal_base_master USING btree (diet_type, context_mode, is_active)"
+    },
+    {
+      "table_name": "meal_base_master",
+      "name": "meal_base_master_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_base_master_pkey ON public.meal_base_master USING btree (base_id)"
+    },
+    {
+      "table_name": "meal_base_slot_mapping",
+      "name": "base_slot_one_primary",
+      "definition": "CREATE UNIQUE INDEX base_slot_one_primary ON public.meal_base_slot_mapping USING btree (base_id) WHERE (is_active AND is_primary)"
+    },
+    {
+      "table_name": "meal_base_slot_mapping",
+      "name": "base_slot_recommend_idx",
+      "definition": "CREATE INDEX base_slot_recommend_idx ON public.meal_base_slot_mapping USING btree (meal_slot, is_active, slot_relevance_score DESC)"
+    },
+    {
+      "table_name": "meal_base_slot_mapping",
+      "name": "meal_base_slot_mapping_base_id_meal_slot_key",
+      "definition": "CREATE UNIQUE INDEX meal_base_slot_mapping_base_id_meal_slot_key ON public.meal_base_slot_mapping USING btree (base_id, meal_slot)"
+    },
+    {
+      "table_name": "meal_base_slot_mapping",
+      "name": "meal_base_slot_mapping_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_base_slot_mapping_pkey ON public.meal_base_slot_mapping USING btree (mapping_id)"
+    },
+    {
+      "table_name": "meal_base_tag_mapping",
+      "name": "meal_base_tag_mapping_base_id_tag_id_key",
+      "definition": "CREATE UNIQUE INDEX meal_base_tag_mapping_base_id_tag_id_key ON public.meal_base_tag_mapping USING btree (base_id, tag_id)"
+    },
+    {
+      "table_name": "meal_base_tag_mapping",
+      "name": "meal_base_tag_mapping_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_base_tag_mapping_pkey ON public.meal_base_tag_mapping USING btree (mapping_id)"
+    },
+    {
+      "table_name": "meal_history_log",
+      "name": "history_profile_logged_idx",
+      "definition": "CREATE INDEX history_profile_logged_idx ON public.meal_history_log USING btree (profile_id, logged_at DESC)"
+    },
+    {
+      "table_name": "meal_history_log",
+      "name": "meal_history_log_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_history_log_pkey ON public.meal_history_log USING btree (history_id)"
+    },
+    {
+      "table_name": "meal_history_side",
+      "name": "meal_history_side_history_id_side_id_key",
+      "definition": "CREATE UNIQUE INDEX meal_history_side_history_id_side_id_key ON public.meal_history_side USING btree (history_id, side_id)"
+    },
+    {
+      "table_name": "meal_history_side",
+      "name": "meal_history_side_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_history_side_pkey ON public.meal_history_side USING btree (history_side_id)"
+    },
+    {
+      "table_name": "meal_interaction_log",
+      "name": "interaction_profile_created_idx",
+      "definition": "CREATE INDEX interaction_profile_created_idx ON public.meal_interaction_log USING btree (profile_id, created_at DESC)"
+    },
+    {
+      "table_name": "meal_interaction_log",
+      "name": "interaction_recommendation_created_idx",
+      "definition": "CREATE INDEX interaction_recommendation_created_idx ON public.meal_interaction_log USING btree (recommendation_id, created_at)"
+    },
+    {
+      "table_name": "meal_interaction_log",
+      "name": "meal_interaction_log_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_interaction_log_pkey ON public.meal_interaction_log USING btree (interaction_id)"
+    },
+    {
+      "table_name": "meal_recommendation",
+      "name": "meal_recommendation_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_recommendation_pkey ON public.meal_recommendation USING btree (recommendation_id)"
+    },
+    {
+      "table_name": "meal_recommendation",
+      "name": "recommendation_profile_created_idx",
+      "definition": "CREATE INDEX recommendation_profile_created_idx ON public.meal_recommendation USING btree (profile_id, created_at DESC)"
+    },
+    {
+      "table_name": "meal_recommendation",
+      "name": "recommendation_session_created_idx",
+      "definition": "CREATE INDEX recommendation_session_created_idx ON public.meal_recommendation USING btree (session_token, created_at DESC)"
+    },
+    {
+      "table_name": "meal_recommendation_side",
+      "name": "meal_recommendation_side_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_recommendation_side_pkey ON public.meal_recommendation_side USING btree (recommendation_side_id)"
+    },
+    {
+      "table_name": "meal_recommendation_side",
+      "name": "meal_recommendation_side_recommendation_id_side_id_key",
+      "definition": "CREATE UNIQUE INDEX meal_recommendation_side_recommendation_id_side_id_key ON public.meal_recommendation_side USING btree (recommendation_id, side_id)"
+    },
+    {
+      "table_name": "meal_tag_master",
+      "name": "meal_tag_master_pkey",
+      "definition": "CREATE UNIQUE INDEX meal_tag_master_pkey ON public.meal_tag_master USING btree (tag_id)"
+    },
+    {
+      "table_name": "meal_tag_master",
+      "name": "meal_tag_master_tag_code_key",
+      "definition": "CREATE UNIQUE INDEX meal_tag_master_tag_code_key ON public.meal_tag_master USING btree (tag_code)"
+    },
+    {
+      "table_name": "privacy_request",
+      "name": "privacy_request_pkey",
+      "definition": "CREATE UNIQUE INDEX privacy_request_pkey ON public.privacy_request USING btree (request_id)"
+    },
+    {
+      "table_name": "profile_cuisine_preference",
+      "name": "profile_cuisine_preference_pkey",
+      "definition": "CREATE UNIQUE INDEX profile_cuisine_preference_pkey ON public.profile_cuisine_preference USING btree (preference_id)"
+    },
+    {
+      "table_name": "profile_cuisine_preference",
+      "name": "profile_cuisine_preference_profile_id_cuisine_id_key",
+      "definition": "CREATE UNIQUE INDEX profile_cuisine_preference_profile_id_cuisine_id_key ON public.profile_cuisine_preference USING btree (profile_id, cuisine_id)"
+    },
+    {
+      "table_name": "profile_cuisine_preference",
+      "name": "profile_cuisine_score_idx",
+      "definition": "CREATE INDEX profile_cuisine_score_idx ON public.profile_cuisine_preference USING btree (profile_id, preference_score DESC)"
+    },
+    {
+      "table_name": "profile_meal_learning",
+      "name": "profile_learning_base_idx",
+      "definition": "CREATE INDEX profile_learning_base_idx ON public.profile_meal_learning USING btree (profile_id, base_id)"
+    },
+    {
+      "table_name": "profile_meal_learning",
+      "name": "profile_meal_learning_identity",
+      "definition": "CREATE UNIQUE INDEX profile_meal_learning_identity ON public.profile_meal_learning USING btree (profile_id, base_id, learning_scope, COALESCE(side_id, '00000000-0000-0000-0000-000000000000'::uuid))"
+    },
+    {
+      "table_name": "profile_meal_learning",
+      "name": "profile_meal_learning_pkey",
+      "definition": "CREATE UNIQUE INDEX profile_meal_learning_pkey ON public.profile_meal_learning USING btree (learning_id)"
+    },
+    {
+      "table_name": "recommendation_model_config",
+      "name": "model_config_one_current",
+      "definition": "CREATE UNIQUE INDEX model_config_one_current ON public.recommendation_model_config USING btree (model_name, strategy_type) WHERE (is_active AND (effective_to IS NULL))"
+    },
+    {
+      "table_name": "recommendation_model_config",
+      "name": "recommendation_model_config_model_name_model_version_key",
+      "definition": "CREATE UNIQUE INDEX recommendation_model_config_model_name_model_version_key ON public.recommendation_model_config USING btree (model_name, model_version)"
+    },
+    {
+      "table_name": "recommendation_model_config",
+      "name": "recommendation_model_config_pkey",
+      "definition": "CREATE UNIQUE INDEX recommendation_model_config_pkey ON public.recommendation_model_config USING btree (config_id)"
+    },
+    {
+      "table_name": "side_cuisine_mapping",
+      "name": "side_cuisine_mapping_pkey",
+      "definition": "CREATE UNIQUE INDEX side_cuisine_mapping_pkey ON public.side_cuisine_mapping USING btree (mapping_id)"
+    },
+    {
+      "table_name": "side_cuisine_mapping",
+      "name": "side_cuisine_mapping_side_id_cuisine_id_key",
+      "definition": "CREATE UNIQUE INDEX side_cuisine_mapping_side_id_cuisine_id_key ON public.side_cuisine_mapping USING btree (side_id, cuisine_id)"
+    },
+    {
+      "table_name": "side_cuisine_mapping",
+      "name": "side_cuisine_one_primary",
+      "definition": "CREATE UNIQUE INDEX side_cuisine_one_primary ON public.side_cuisine_mapping USING btree (side_id) WHERE (is_active AND is_primary)"
+    },
+    {
+      "table_name": "side_master",
+      "name": "side_category_diet_idx",
+      "definition": "CREATE INDEX side_category_diet_idx ON public.side_master USING btree (side_category, diet_type, is_active)"
+    },
+    {
+      "table_name": "side_master",
+      "name": "side_master_pkey",
+      "definition": "CREATE UNIQUE INDEX side_master_pkey ON public.side_master USING btree (side_id)"
+    },
+    {
+      "table_name": "side_tag_mapping",
+      "name": "side_tag_mapping_pkey",
+      "definition": "CREATE UNIQUE INDEX side_tag_mapping_pkey ON public.side_tag_mapping USING btree (mapping_id)"
+    },
+    {
+      "table_name": "side_tag_mapping",
+      "name": "side_tag_mapping_side_id_tag_id_key",
+      "definition": "CREATE UNIQUE INDEX side_tag_mapping_side_id_tag_id_key ON public.side_tag_mapping USING btree (side_id, tag_id)"
+    }
+  ],
+  "foreignKeys": [
+    {
+      "name": "admin_data_review_queue_reviewed_by_profile_id_fkey",
+      "table_name": "admin_data_review_queue",
+      "definition": "FOREIGN KEY (reviewed_by_profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "admin_data_review_queue_submitted_by_profile_id_fkey",
+      "table_name": "admin_data_review_queue",
+      "definition": "FOREIGN KEY (submitted_by_profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "anonymous_sessions_location_id_fkey",
+      "table_name": "anonymous_sessions",
+      "definition": "FOREIGN KEY (location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "anonymous_sessions_profile_id_fkey",
+      "table_name": "anonymous_sessions",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "app_profile_auth_user_id_fkey",
+      "table_name": "app_profile",
+      "definition": "FOREIGN KEY (auth_user_id) REFERENCES auth.users(id)"
+    },
+    {
+      "name": "audit_log_performed_by_profile_id_fkey",
+      "table_name": "audit_log",
+      "definition": "FOREIGN KEY (performed_by_profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "base_side_affinity_base_id_fkey",
+      "table_name": "base_side_affinity",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "base_side_affinity_side_id_fkey",
+      "table_name": "base_side_affinity",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "base_side_slot_rule_base_id_fkey",
+      "table_name": "base_side_slot_rule",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "city_district_mapping_district_location_id_fkey",
+      "table_name": "city_district_mapping",
+      "definition": "FOREIGN KEY (district_location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "consent_log_profile_id_fkey",
+      "table_name": "consent_log",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "consent_log_session_token_fkey",
+      "table_name": "consent_log",
+      "definition": "FOREIGN KEY (session_token) REFERENCES anonymous_sessions(session_token)"
+    },
+    {
+      "name": "data_import_batch_created_by_profile_id_fkey",
+      "table_name": "data_import_batch",
+      "definition": "FOREIGN KEY (created_by_profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "data_import_record_batch_id_fkey",
+      "table_name": "data_import_record",
+      "definition": "FOREIGN KEY (batch_id) REFERENCES data_import_batch(batch_id) ON DELETE CASCADE"
+    },
+    {
+      "name": "data_import_record_review_id_fkey",
+      "table_name": "data_import_record",
+      "definition": "FOREIGN KEY (review_id) REFERENCES admin_data_review_queue(review_id)"
+    },
+    {
+      "name": "district_base_side_popularity_base_id_fkey",
+      "table_name": "district_base_side_popularity",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "district_base_side_popularity_district_location_id_fkey",
+      "table_name": "district_base_side_popularity",
+      "definition": "FOREIGN KEY (district_location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "district_base_side_popularity_side_id_fkey",
+      "table_name": "district_base_side_popularity",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "district_cuisine_popularity_cuisine_id_fkey",
+      "table_name": "district_cuisine_popularity",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "district_cuisine_popularity_district_location_id_fkey",
+      "table_name": "district_cuisine_popularity",
+      "definition": "FOREIGN KEY (district_location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "food_media_asset_base_id_fkey",
+      "table_name": "food_media_asset",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "food_media_asset_side_id_fkey",
+      "table_name": "food_media_asset",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "location_cuisine_mapping_cuisine_id_fkey",
+      "table_name": "location_cuisine_mapping",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "location_cuisine_mapping_location_id_fkey",
+      "table_name": "location_cuisine_mapping",
+      "definition": "FOREIGN KEY (location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "meal_base_cuisine_mapping_base_id_fkey",
+      "table_name": "meal_base_cuisine_mapping",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "meal_base_cuisine_mapping_cuisine_id_fkey",
+      "table_name": "meal_base_cuisine_mapping",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "meal_base_master_cuisine_id_fkey",
+      "table_name": "meal_base_master",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "meal_base_slot_mapping_base_id_fkey",
+      "table_name": "meal_base_slot_mapping",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "meal_base_tag_mapping_base_id_fkey",
+      "table_name": "meal_base_tag_mapping",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "meal_base_tag_mapping_tag_id_fkey",
+      "table_name": "meal_base_tag_mapping",
+      "definition": "FOREIGN KEY (tag_id) REFERENCES meal_tag_master(tag_id)"
+    },
+    {
+      "name": "meal_history_log_base_id_fkey",
+      "table_name": "meal_history_log",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "meal_history_log_cuisine_id_fkey",
+      "table_name": "meal_history_log",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "meal_history_log_location_id_fkey",
+      "table_name": "meal_history_log",
+      "definition": "FOREIGN KEY (location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "meal_history_log_profile_id_fkey",
+      "table_name": "meal_history_log",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "meal_history_log_recommendation_id_fkey",
+      "table_name": "meal_history_log",
+      "definition": "FOREIGN KEY (recommendation_id) REFERENCES meal_recommendation(recommendation_id)"
+    },
+    {
+      "name": "meal_history_log_session_token_fkey",
+      "table_name": "meal_history_log",
+      "definition": "FOREIGN KEY (session_token) REFERENCES anonymous_sessions(session_token)"
+    },
+    {
+      "name": "meal_history_side_history_id_fkey",
+      "table_name": "meal_history_side",
+      "definition": "FOREIGN KEY (history_id) REFERENCES meal_history_log(history_id) ON DELETE CASCADE"
+    },
+    {
+      "name": "meal_history_side_side_id_fkey",
+      "table_name": "meal_history_side",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "meal_interaction_log_base_id_fkey",
+      "table_name": "meal_interaction_log",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "meal_interaction_log_cuisine_id_fkey",
+      "table_name": "meal_interaction_log",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "meal_interaction_log_location_id_fkey",
+      "table_name": "meal_interaction_log",
+      "definition": "FOREIGN KEY (location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "meal_interaction_log_profile_id_fkey",
+      "table_name": "meal_interaction_log",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "meal_interaction_log_recommendation_id_fkey",
+      "table_name": "meal_interaction_log",
+      "definition": "FOREIGN KEY (recommendation_id) REFERENCES meal_recommendation(recommendation_id)"
+    },
+    {
+      "name": "meal_interaction_log_session_token_fkey",
+      "table_name": "meal_interaction_log",
+      "definition": "FOREIGN KEY (session_token) REFERENCES anonymous_sessions(session_token)"
+    },
+    {
+      "name": "meal_interaction_log_side_id_fkey",
+      "table_name": "meal_interaction_log",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "meal_recommendation_base_id_fkey",
+      "table_name": "meal_recommendation",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "meal_recommendation_location_id_fkey",
+      "table_name": "meal_recommendation",
+      "definition": "FOREIGN KEY (location_id) REFERENCES location_master(location_id)"
+    },
+    {
+      "name": "meal_recommendation_profile_id_fkey",
+      "table_name": "meal_recommendation",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "meal_recommendation_session_token_fkey",
+      "table_name": "meal_recommendation",
+      "definition": "FOREIGN KEY (session_token) REFERENCES anonymous_sessions(session_token)"
+    },
+    {
+      "name": "meal_recommendation_side_recommendation_id_fkey",
+      "table_name": "meal_recommendation_side",
+      "definition": "FOREIGN KEY (recommendation_id) REFERENCES meal_recommendation(recommendation_id) ON DELETE CASCADE"
+    },
+    {
+      "name": "meal_recommendation_side_side_id_fkey",
+      "table_name": "meal_recommendation_side",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "privacy_request_profile_id_fkey",
+      "table_name": "privacy_request",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "profile_cuisine_preference_cuisine_id_fkey",
+      "table_name": "profile_cuisine_preference",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "profile_cuisine_preference_profile_id_fkey",
+      "table_name": "profile_cuisine_preference",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "profile_meal_learning_base_id_fkey",
+      "table_name": "profile_meal_learning",
+      "definition": "FOREIGN KEY (base_id) REFERENCES meal_base_master(base_id)"
+    },
+    {
+      "name": "profile_meal_learning_profile_id_fkey",
+      "table_name": "profile_meal_learning",
+      "definition": "FOREIGN KEY (profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "profile_meal_learning_side_id_fkey",
+      "table_name": "profile_meal_learning",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "recommendation_model_config_created_by_profile_id_fkey",
+      "table_name": "recommendation_model_config",
+      "definition": "FOREIGN KEY (created_by_profile_id) REFERENCES app_profile(profile_id)"
+    },
+    {
+      "name": "side_cuisine_mapping_cuisine_id_fkey",
+      "table_name": "side_cuisine_mapping",
+      "definition": "FOREIGN KEY (cuisine_id) REFERENCES cuisine_master(cuisine_id)"
+    },
+    {
+      "name": "side_cuisine_mapping_side_id_fkey",
+      "table_name": "side_cuisine_mapping",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "side_tag_mapping_side_id_fkey",
+      "table_name": "side_tag_mapping",
+      "definition": "FOREIGN KEY (side_id) REFERENCES side_master(side_id)"
+    },
+    {
+      "name": "side_tag_mapping_tag_id_fkey",
+      "table_name": "side_tag_mapping",
+      "definition": "FOREIGN KEY (tag_id) REFERENCES meal_tag_master(tag_id)"
+    }
+  ],
+  "policies": [
+    {
+      "table_name": "anonymous_sessions",
+      "name": "session_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM app_profile p\n  WHERE ((p.profile_id = anonymous_sessions.profile_id) AND (p.auth_user_id = auth.uid()))))",
+      "with_check": null
+    },
+    {
+      "table_name": "app_profile",
+      "name": "profile_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(auth_user_id = auth.uid())",
+      "with_check": null
+    },
+    {
+      "table_name": "app_profile",
+      "name": "profile_own_update",
+      "roles": "{authenticated}",
+      "cmd": "UPDATE",
+      "qual": "(auth_user_id = auth.uid())",
+      "with_check": "(auth_user_id = auth.uid())"
+    },
+    {
+      "table_name": "base_side_affinity",
+      "name": "reference_affinity_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    },
+    {
+      "table_name": "base_side_slot_rule",
+      "name": "reference_slot_rule_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "is_active",
+      "with_check": null
+    },
+    {
+      "table_name": "city_district_mapping",
+      "name": "reference_city_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND (EXISTS ( SELECT 1\n   FROM location_master l\n  WHERE ((l.location_id = city_district_mapping.district_location_id) AND l.is_active))))",
+      "with_check": null
+    },
+    {
+      "table_name": "consent_log",
+      "name": "consent_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(profile_id IN ( SELECT app_profile.profile_id\n   FROM app_profile\n  WHERE (app_profile.auth_user_id = auth.uid())))",
+      "with_check": null
+    },
+    {
+      "table_name": "cuisine_master",
+      "name": "reference_cuisine_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "is_active",
+      "with_check": null
+    },
+    {
+      "table_name": "food_media_asset",
+      "name": "reference_media_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    },
+    {
+      "table_name": "location_cuisine_mapping",
+      "name": "reference_location_cuisine_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "is_active",
+      "with_check": null
+    },
+    {
+      "table_name": "location_master",
+      "name": "reference_location_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "is_active",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_base_cuisine_mapping",
+      "name": "reference_base_cuisine_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_base_master",
+      "name": "reference_base_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_base_slot_mapping",
+      "name": "reference_base_slot_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_base_tag_mapping",
+      "name": "reference_base_tag_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_history_log",
+      "name": "history_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM app_profile p\n  WHERE ((p.profile_id = meal_history_log.profile_id) AND (p.auth_user_id = auth.uid()))))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_history_side",
+      "name": "history_side_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (meal_history_log h\n     JOIN app_profile p ON ((p.profile_id = h.profile_id)))\n  WHERE ((h.history_id = meal_history_side.history_id) AND (p.auth_user_id = auth.uid()))))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_interaction_log",
+      "name": "interaction_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM app_profile p\n  WHERE ((p.profile_id = meal_interaction_log.profile_id) AND (p.auth_user_id = auth.uid()))))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_recommendation",
+      "name": "recommendation_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM app_profile p\n  WHERE ((p.profile_id = meal_recommendation.profile_id) AND (p.auth_user_id = auth.uid()))))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_recommendation_side",
+      "name": "recommendation_side_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (meal_recommendation r\n     JOIN app_profile p ON ((p.profile_id = r.profile_id)))\n  WHERE ((r.recommendation_id = meal_recommendation_side.recommendation_id) AND (p.auth_user_id = auth.uid()))))",
+      "with_check": null
+    },
+    {
+      "table_name": "meal_tag_master",
+      "name": "reference_tag_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "is_active",
+      "with_check": null
+    },
+    {
+      "table_name": "privacy_request",
+      "name": "privacy_own_insert",
+      "roles": "{authenticated}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "(profile_id IN ( SELECT app_profile.profile_id\n   FROM app_profile\n  WHERE (app_profile.auth_user_id = auth.uid())))"
+    },
+    {
+      "table_name": "privacy_request",
+      "name": "privacy_own_read",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(profile_id IN ( SELECT app_profile.profile_id\n   FROM app_profile\n  WHERE (app_profile.auth_user_id = auth.uid())))",
+      "with_check": null
+    },
+    {
+      "table_name": "side_cuisine_mapping",
+      "name": "reference_side_cuisine_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "is_active",
+      "with_check": null
+    },
+    {
+      "table_name": "side_master",
+      "name": "reference_side_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    },
+    {
+      "table_name": "side_tag_mapping",
+      "name": "reference_side_tag_read",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(is_active AND ((quality_status)::text = 'APPROVED'::text))",
+      "with_check": null
+    }
+  ],
+  "migrations": [
+    {
+      "version": "202607050001",
+      "name": "create_spoonling_schema"
+    },
+    {
+      "version": "202607050002",
+      "name": "add_ppl_runtime_schema"
+    },
+    {
+      "version": "202607050003",
+      "name": "add_target_demographics"
+    },
+    {
+      "version": "202608020001",
+      "name": "reset_application_schema"
+    },
+    {
+      "version": "202608020002",
+      "name": "create_locked_schema"
+    },
+    {
+      "version": "202608020003",
+      "name": "indexes_and_triggers"
+    },
+    {
+      "version": "202608020004",
+      "name": "row_level_security"
+    },
+    {
+      "version": "202608020005",
+      "name": "seed"
+    }
+  ],
+  "authUserCount": 0
+}

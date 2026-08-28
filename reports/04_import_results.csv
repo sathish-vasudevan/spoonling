@@ -1,0 +1,14 @@
+table_name,expected_rows,actual_rows,inserted_rows,updated_rows,unchanged_rows,rejected_rows,failed_rows,status
+location_master,4,4,4,0,0,0,0,PASS
+cuisine_master,14,14,14,0,0,0,0,PASS
+meal_tag_master,20,20,20,0,0,0,0,PASS
+meal_base_master,160,160,160,0,0,0,0,PASS
+side_master,151,151,151,0,0,0,0,PASS
+location_cuisine_mapping,56,56,56,0,0,0,0,PASS
+meal_base_cuisine_mapping,270,270,270,0,0,0,0,PASS
+side_cuisine_mapping,328,328,328,0,0,0,0,PASS
+meal_base_slot_mapping,321,321,321,0,0,0,0,PASS
+meal_base_tag_mapping,631,631,631,0,0,0,0,PASS
+side_tag_mapping,485,485,485,0,0,0,0,PASS
+base_side_affinity,862,862,862,0,0,0,0,PASS
+base_side_slot_rule,93,93,93,0,0,0,0,PASS

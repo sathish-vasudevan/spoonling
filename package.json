@@ -1,0 +1,37 @@
+{
+  "name": "spoonling",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test:recommendation": "node --experimental-strip-types --test src/core/recommendation/diversity.test.ts",
+    "test:validation": "node --experimental-strip-types --test src/core/api/request-validation.test.ts",
+    "test:recipe": "node --experimental-strip-types --test src/core/recipe/validation.test.ts",
+    "test:ranking": "node --experimental-strip-types --test src/core/ppl.test.ts",
+    "test:workflow": "node --experimental-strip-types --test src/core/recommendation/session-state.test.ts src/core/preferences/cuisine-selection.test.ts",
+    "test:identity": "node --experimental-strip-types --test src/core/identity/merge-learning.test.ts",
+    "test": "npm run test:recommendation && npm run test:identity && npm run test:validation && npm run test:recipe && npm run test:ranking && npm run test:workflow",
+    "import:locations": "node scripts/import-locations.mjs",
+    "import:meals": "node scripts/import-meals.mjs",
+    "reload:meals:v2": "node scripts/reload-meals-v2.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.19.0",
+    "@supabase/supabase-js": "^2.50.0",
+    "csv-parse": "^6.1.0",
+    "next": "^15.3.4",
+    "pg": "^8.16.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/pg": "^8.15.4",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "typescript": "^5.8.3"
+  }
+}

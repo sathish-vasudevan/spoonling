@@ -1,0 +1,161 @@
+﻿meal_base_id,meal_base_code,meal_base_name,meal_base_type,default_serving_unit,vegetarian_flag,description,status
+MB_IDLI,IDLI,Idli,tiffin,plate,true,"Idli, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_MINI_IDLI,MINI_IDLI,Mini Idli,tiffin,plate,true,"Mini Idli, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_KANCHIPURAM_IDLI,KANCHIPURAM_IDLI,Kanchipuram Idli,tiffin,plate,true,"Kanchipuram Idli, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_RAVA_IDLI,RAVA_IDLI,Rava Idli,tiffin,plate,true,"Rava Idli, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_MILLET_IDLI,MILLET_IDLI,Millet Idli,tiffin,plate,true,"Millet Idli, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_PLAIN_DOSA,PLAIN_DOSA,Plain Dosa,tiffin,plate,true,"Plain Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_MASALA_DOSA,MASALA_DOSA,Masala Dosa,tiffin,plate,true,"Masala Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_PODI_DOSA,PODI_DOSA,Podi Dosa,tiffin,plate,true,"Podi Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_GHEE_ROAST_DOSA,GHEE_ROAST_DOSA,Ghee Roast Dosa,tiffin,plate,true,"Ghee Roast Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_ONION_DOSA,ONION_DOSA,Onion Dosa,tiffin,plate,true,"Onion Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_RAVA_DOSA,RAVA_DOSA,Rava Dosa,tiffin,plate,true,"Rava Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_ONION_RAVA_DOSA,ONION_RAVA_DOSA,Onion Rava Dosa,tiffin,plate,true,"Onion Rava Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_SET_DOSA,SET_DOSA,Set Dosa,tiffin,plate,true,"Set Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_KAL_DOSA,KAL_DOSA,Kal Dosa,tiffin,plate,true,"Kal Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_UTHAPPAM,UTHAPPAM,Uthappam,tiffin,plate,true,"Uthappam, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_ONION_UTHAPPAM,ONION_UTHAPPAM,Onion Uthappam,tiffin,plate,true,"Onion Uthappam, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_PODI_UTHAPPAM,PODI_UTHAPPAM,Podi Uthappam,tiffin,plate,true,"Podi Uthappam, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_ADAI,ADAI,Adai,tiffin,plate,true,"Adai, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_PESARATTU,PESARATTU,Pesarattu,tiffin,plate,true,"Pesarattu, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_APPAM,APPAM,Appam,tiffin,plate,true,"Appam, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_IDIYAPPAM,IDIYAPPAM,Idiyappam,tiffin,plate,true,"Idiyappam, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_VEN_PONGAL,VEN_PONGAL,Ven Pongal,tiffin,plate,true,"Ven Pongal, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_RAVA_PONGAL,RAVA_PONGAL,Rava Pongal,tiffin,plate,true,"Rava Pongal, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_UPMA,UPMA,Upma,tiffin,plate,true,"Upma, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_RAVA_KICHADI,RAVA_KICHADI,Rava Kichadi,tiffin,plate,true,"Rava Kichadi, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_SEMIYA_UPMA,SEMIYA_UPMA,Semiya Upma,tiffin,plate,true,"Semiya Upma, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_AVAL_UPMA,AVAL_UPMA,Aval Upma,tiffin,plate,true,"Aval Upma, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_SAVOURY_KOZHUKATTAI,SAVOURY_KOZHUKATTAI,Savoury Kozhukattai,tiffin,plate,true,"Savoury Kozhukattai, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_KARA_PANIYARAM,KARA_PANIYARAM,Kara Paniyaram,tiffin,plate,true,"Kara Paniyaram, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_MEDU_VADA,MEDU_VADA,Medu Vada,tiffin,plate,true,"Medu Vada, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_SAMBAR_VADA,SAMBAR_VADA,Sambar Vada,tiffin,plate,true,"Sambar Vada, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_CURD_VADA,CURD_VADA,Curd Vada,tiffin,plate,true,"Curd Vada, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_POORI,POORI,Poori,tiffin,plate,true,"Poori, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_CHAPATI,CHAPATI,Chapati,bread,piece,true,"Chapati, curated as a bread meal base for recommendation and side pairing.",active
+MB_PAROTTA,PAROTTA,Parotta,parotta,piece,true,"Parotta, curated as a parotta meal base for recommendation and side pairing.",active
+MB_BUN_PAROTTA,BUN_PAROTTA,Bun Parotta,parotta,piece,true,"Bun Parotta, curated as a parotta meal base for recommendation and side pairing.",active
+MB_COIN_PAROTTA,COIN_PAROTTA,Coin Parotta,parotta,plate,true,"Coin Parotta, curated as a parotta meal base for recommendation and side pairing.",active
+MB_CEYLON_PAROTTA,CEYLON_PAROTTA,Ceylon Parotta,parotta,piece,true,"Ceylon Parotta, curated as a parotta meal base for recommendation and side pairing.",active
+MB_VEG_KOTHU_PAROTTA,VEG_KOTHU_PAROTTA,Vegetable Kothu Parotta,parotta,plate,true,"Vegetable Kothu Parotta, curated as a parotta meal base for recommendation and side pairing.",active
+MB_EGG_KOTHU_PAROTTA,EGG_KOTHU_PAROTTA,Egg Kothu Parotta,parotta,plate,false,"Egg Kothu Parotta, curated as a parotta meal base for recommendation and side pairing.",active
+MB_CHICKEN_KOTHU_PAROTTA,CHICKEN_KOTHU_PAROTTA,Chicken Kothu Parotta,parotta,plate,false,"Chicken Kothu Parotta, curated as a parotta meal base for recommendation and side pairing.",active
+MB_RAGI_DOSA,RAGI_DOSA,Ragi Dosa,tiffin,plate,true,"Ragi Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_KAMBU_DOSA,KAMBU_DOSA,Kambu Dosa,tiffin,plate,true,"Kambu Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_CHOLAM_DOSA,CHOLAM_DOSA,Cholam Dosa,tiffin,plate,true,"Cholam Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_THINAI_DOSA,THINAI_DOSA,Thinai Dosa,tiffin,plate,true,"Thinai Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_WHEAT_DOSA,WHEAT_DOSA,Wheat Dosa,tiffin,plate,true,"Wheat Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_NEER_DOSA,NEER_DOSA,Neer Dosa,tiffin,plate,true,"Neer Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_PUTTU,PUTTU,Puttu,tiffin,plate,true,"Puttu, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_RAGI_PUTTU,RAGI_PUTTU,Ragi Puttu,tiffin,plate,true,"Ragi Puttu, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_AKKI_ROTI,AKKI_ROTI,Akki Roti,bread,piece,true,"Akki Roti, curated as a bread meal base for recommendation and side pairing.",active
+MB_THAVALA_ADAI,THAVALA_ADAI,Thavala Adai,tiffin,plate,true,"Thavala Adai, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_EGG_DOSA,EGG_DOSA,Egg Dosa,tiffin,plate,false,"Egg Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_KARI_DOSA,KARI_DOSA,Kari Dosa,tiffin,plate,false,"Kari Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_PANEER_DOSA,PANEER_DOSA,Paneer Dosa,tiffin,plate,true,"Paneer Dosa, curated as a tiffin meal base for recommendation and side pairing.",active
+MB_STEAMED_RICE,STEAMED_RICE,Steamed Rice,rice,plate,true,"Steamed Rice, curated as a rice meal base for recommendation and side pairing.",active
+MB_SAMBAR_RICE,SAMBAR_RICE,Sambar Rice,mixed_rice,plate,true,"Sambar Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_RASAM_RICE,RASAM_RICE,Rasam Rice,mixed_rice,plate,true,"Rasam Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_CURD_RICE,CURD_RICE,Curd Rice,mixed_rice,plate,true,"Curd Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_LEMON_RICE,LEMON_RICE,Lemon Rice,mixed_rice,plate,true,"Lemon Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_TAMARIND_RICE,TAMARIND_RICE,Tamarind Rice,mixed_rice,plate,true,"Tamarind Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_COCONUT_RICE,COCONUT_RICE,Coconut Rice,mixed_rice,plate,true,"Coconut Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_TOMATO_RICE,TOMATO_RICE,Tomato Rice,mixed_rice,plate,true,"Tomato Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_MINT_RICE,MINT_RICE,Mint Rice,mixed_rice,plate,true,"Mint Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_CORIANDER_RICE,CORIANDER_RICE,Coriander Rice,mixed_rice,plate,true,"Coriander Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_SESAME_RICE,SESAME_RICE,Sesame Rice,mixed_rice,plate,true,"Sesame Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_CURRY_LEAF_RICE,CURRY_LEAF_RICE,Curry Leaf Rice,mixed_rice,plate,true,"Curry Leaf Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_VEGETABLE_PULAO,VEGETABLE_PULAO,Vegetable Pulao,mixed_rice,plate,true,"Vegetable Pulao, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_PEAS_PULAO,PEAS_PULAO,Peas Pulao,mixed_rice,plate,true,"Peas Pulao, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_GHEE_RICE,GHEE_RICE,Ghee Rice,mixed_rice,plate,true,"Ghee Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_JEERA_RICE,JEERA_RICE,Jeera Rice,mixed_rice,plate,true,"Jeera Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_VEG_BIRYANI,VEG_BIRYANI,Vegetable Biryani,biryani,plate,true,"Vegetable Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_MUSHROOM_BIRYANI,MUSHROOM_BIRYANI,Mushroom Biryani,biryani,plate,true,"Mushroom Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_PANEER_BIRYANI,PANEER_BIRYANI,Paneer Biryani,biryani,plate,true,"Paneer Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_CHICKEN_BIRYANI,CHICKEN_BIRYANI,Chicken Biryani,biryani,plate,false,"Chicken Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_MUTTON_BIRYANI,MUTTON_BIRYANI,Mutton Biryani,biryani,plate,false,"Mutton Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_EGG_BIRYANI,EGG_BIRYANI,Egg Biryani,biryani,plate,false,"Egg Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_FISH_BIRYANI,FISH_BIRYANI,Fish Biryani,biryani,plate,false,"Fish Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_PRAWN_BIRYANI,PRAWN_BIRYANI,Prawn Biryani,biryani,plate,false,"Prawn Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_AMBUR_CHICKEN_BIRYANI,AMBUR_CHICKEN_BIRYANI,Ambur Chicken Biryani,biryani,plate,false,"Ambur Chicken Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_DINDIGUL_CHICKEN_BIRYANI,DINDIGUL_CHICKEN_BIRYANI,Dindigul Chicken Biryani,biryani,plate,false,"Dindigul Chicken Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_DINDIGUL_MUTTON_BIRYANI,DINDIGUL_MUTTON_BIRYANI,Dindigul Mutton Biryani,biryani,plate,false,"Dindigul Mutton Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_ARCOT_BIRYANI,ARCOT_BIRYANI,Arcot Biryani,biryani,plate,false,"Arcot Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_VANIYAMBADI_BIRYANI,VANIYAMBADI_BIRYANI,Vaniyambadi Biryani,biryani,plate,false,"Vaniyambadi Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_HYDERABADI_CHICKEN_BIRYANI,HYDERABADI_CHICKEN_BIRYANI,Hyderabadi Chicken Biryani,biryani,plate,false,"Hyderabadi Chicken Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_THALASSERY_CHICKEN_BIRYANI,THALASSERY_CHICKEN_BIRYANI,Thalassery Chicken Biryani,biryani,plate,false,"Thalassery Chicken Biryani, curated as a biryani meal base for recommendation and side pairing.",active
+MB_VEG_FRIED_RICE,VEG_FRIED_RICE,Vegetable Fried Rice,fried_rice,plate,true,"Vegetable Fried Rice, curated as a fried rice meal base for recommendation and side pairing.",active
+MB_EGG_FRIED_RICE,EGG_FRIED_RICE,Egg Fried Rice,fried_rice,plate,false,"Egg Fried Rice, curated as a fried rice meal base for recommendation and side pairing.",active
+MB_CHICKEN_FRIED_RICE,CHICKEN_FRIED_RICE,Chicken Fried Rice,fried_rice,plate,false,"Chicken Fried Rice, curated as a fried rice meal base for recommendation and side pairing.",active
+MB_SCHEZWAN_VEG_FRIED_RICE,SCHEZWAN_VEG_FRIED_RICE,Schezwan Vegetable Fried Rice,fried_rice,plate,true,"Schezwan Vegetable Fried Rice, curated as a fried rice meal base for recommendation and side pairing.",active
+MB_SCHEZWAN_CHICKEN_FRIED_RICE,SCHEZWAN_CHICKEN_FRIED_RICE,Schezwan Chicken Fried Rice,fried_rice,plate,false,"Schezwan Chicken Fried Rice, curated as a fried rice meal base for recommendation and side pairing.",active
+MB_BISIBELE_BATH,BISIBELE_BATH,Bisi Bele Bath,mixed_rice,plate,true,"Bisi Bele Bath, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_VANGI_BATH,VANGI_BATH,Vangi Bath,mixed_rice,plate,true,"Vangi Bath, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_KHARA_BATH,KHARA_BATH,Khara Bath,mixed_rice,plate,true,"Khara Bath, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_ARISI_PARUPPU_SADAM,ARISI_PARUPPU_SADAM,Arisi Paruppu Sadam,mixed_rice,plate,true,"Arisi Paruppu Sadam, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_KEERAI_SADAM,KEERAI_SADAM,Keerai Sadam,mixed_rice,plate,true,"Keerai Sadam, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_VEGETABLE_KHICHDI,VEGETABLE_KHICHDI,Vegetable Khichdi,mixed_rice,plate,true,"Vegetable Khichdi, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_MOONG_DAL_KHICHDI,MOONG_DAL_KHICHDI,Moong Dal Khichdi,mixed_rice,plate,true,"Moong Dal Khichdi, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_MILLET_KHICHDI,MILLET_KHICHDI,Millet Khichdi,mixed_rice,plate,true,"Millet Khichdi, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_OATS_KHICHDI,OATS_KHICHDI,Oats Khichdi,mixed_rice,plate,true,"Oats Khichdi, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_PULIYOGARE,PULIYOGARE,Puliyogare,mixed_rice,plate,true,"Puliyogare, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_COCONUT_MILK_RICE,COCONUT_MILK_RICE,Coconut Milk Rice,mixed_rice,plate,true,"Coconut Milk Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_BRINJI_RICE,BRINJI_RICE,Brinji Rice,mixed_rice,plate,true,"Brinji Rice, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_KUSKA,KUSKA,Kuska,mixed_rice,plate,true,"Kuska, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_CHICKEN_KUSKA,CHICKEN_KUSKA,Chicken Kuska,mixed_rice,plate,false,"Chicken Kuska, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_MUTTON_KUSKA,MUTTON_KUSKA,Mutton Kuska,mixed_rice,plate,false,"Mutton Kuska, curated as a mixed rice meal base for recommendation and side pairing.",active
+MB_VEG_HAKKA_NOODLES,VEG_HAKKA_NOODLES,Vegetable Hakka Noodles,noodles,plate,true,"Vegetable Hakka Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_EGG_NOODLES,EGG_NOODLES,Egg Noodles,noodles,plate,false,"Egg Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_CHICKEN_NOODLES,CHICKEN_NOODLES,Chicken Noodles,noodles,plate,false,"Chicken Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_SCHEZWAN_VEG_NOODLES,SCHEZWAN_VEG_NOODLES,Schezwan Vegetable Noodles,noodles,plate,true,"Schezwan Vegetable Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_SCHEZWAN_CHICKEN_NOODLES,SCHEZWAN_CHICKEN_NOODLES,Schezwan Chicken Noodles,noodles,plate,false,"Schezwan Chicken Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_PANEER_NOODLES,PANEER_NOODLES,Paneer Noodles,noodles,plate,true,"Paneer Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_GARLIC_NOODLES,GARLIC_NOODLES,Garlic Noodles,noodles,plate,true,"Garlic Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_SINGAPORE_VEG_NOODLES,SINGAPORE_VEG_NOODLES,Singapore-style Vegetable Noodles,noodles,plate,true,"Singapore-style Vegetable Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_SINGAPORE_CHICKEN_NOODLES,SINGAPORE_CHICKEN_NOODLES,Singapore-style Chicken Noodles,noodles,plate,false,"Singapore-style Chicken Noodles, curated as a noodles meal base for recommendation and side pairing.",active
+MB_VEG_PASTA_RED_SAUCE,VEG_PASTA_RED_SAUCE,Vegetable Pasta - Red Sauce,pasta,plate,true,"Vegetable Pasta - Red Sauce, curated as a pasta meal base for recommendation and side pairing.",active
+MB_VEG_PASTA_WHITE_SAUCE,VEG_PASTA_WHITE_SAUCE,Vegetable Pasta - White Sauce,pasta,plate,true,"Vegetable Pasta - White Sauce, curated as a pasta meal base for recommendation and side pairing.",active
+MB_CHICKEN_PASTA_RED_SAUCE,CHICKEN_PASTA_RED_SAUCE,Chicken Pasta - Red Sauce,pasta,plate,false,"Chicken Pasta - Red Sauce, curated as a pasta meal base for recommendation and side pairing.",active
+MB_CHICKEN_PASTA_WHITE_SAUCE,CHICKEN_PASTA_WHITE_SAUCE,Chicken Pasta - White Sauce,pasta,plate,false,"Chicken Pasta - White Sauce, curated as a pasta meal base for recommendation and side pairing.",active
+MB_MASALA_MACARONI,MASALA_MACARONI,Masala Macaroni,pasta,plate,true,"Masala Macaroni, curated as a pasta meal base for recommendation and side pairing.",active
+MB_ROTI,ROTI,Roti,bread,piece,true,"Roti, curated as a bread meal base for recommendation and side pairing.",active
+MB_PHULKA,PHULKA,Phulka,bread,piece,true,"Phulka, curated as a bread meal base for recommendation and side pairing.",active
+MB_NAAN,NAAN,Naan,bread,piece,true,"Naan, curated as a bread meal base for recommendation and side pairing.",active
+MB_BUTTER_NAAN,BUTTER_NAAN,Butter Naan,bread,piece,true,"Butter Naan, curated as a bread meal base for recommendation and side pairing.",active
+MB_KULCHA,KULCHA,Kulcha,bread,piece,true,"Kulcha, curated as a bread meal base for recommendation and side pairing.",active
+MB_ALOO_PARATHA,ALOO_PARATHA,Aloo Paratha,bread,piece,true,"Aloo Paratha, curated as a bread meal base for recommendation and side pairing.",active
+MB_GOBI_PARATHA,GOBI_PARATHA,Gobi Paratha,bread,piece,true,"Gobi Paratha, curated as a bread meal base for recommendation and side pairing.",active
+MB_PANEER_PARATHA,PANEER_PARATHA,Paneer Paratha,bread,piece,true,"Paneer Paratha, curated as a bread meal base for recommendation and side pairing.",active
+MB_METHI_PARATHA,METHI_PARATHA,Methi Paratha,bread,piece,true,"Methi Paratha, curated as a bread meal base for recommendation and side pairing.",active
+MB_CHOLE_BHATURE,CHOLE_BHATURE,Chole Bhature,north_indian_meal,plate,true,"Chole Bhature, curated as a north indian meal meal base for recommendation and side pairing.",active
+MB_CHOLE_KULCHA,CHOLE_KULCHA,Chole Kulcha,north_indian_meal,plate,true,"Chole Kulcha, curated as a north indian meal meal base for recommendation and side pairing.",active
+MB_PAV_BHAJI,PAV_BHAJI,Pav Bhaji,north_indian_meal,plate,true,"Pav Bhaji, curated as a north indian meal meal base for recommendation and side pairing.",active
+MB_RAJMA_CHAWAL,RAJMA_CHAWAL,Rajma Chawal,north_indian_meal,plate,true,"Rajma Chawal, curated as a north indian meal meal base for recommendation and side pairing.",active
+MB_CHOLE_RICE,CHOLE_RICE,Chole Rice,north_indian_meal,plate,true,"Chole Rice, curated as a north indian meal meal base for recommendation and side pairing.",active
+MB_DAL_RICE_BOWL,DAL_RICE_BOWL,Dal Rice Bowl,bowl,bowl,true,"Dal Rice Bowl, curated as a bowl meal base for recommendation and side pairing.",active
+MB_PANEER_RICE_BOWL,PANEER_RICE_BOWL,Paneer Rice Bowl,bowl,bowl,true,"Paneer Rice Bowl, curated as a bowl meal base for recommendation and side pairing.",active
+MB_CHICKEN_RICE_BOWL,CHICKEN_RICE_BOWL,Chicken Rice Bowl,bowl,bowl,false,"Chicken Rice Bowl, curated as a bowl meal base for recommendation and side pairing.",active
+MB_EGG_RICE_BOWL,EGG_RICE_BOWL,Egg Rice Bowl,bowl,bowl,false,"Egg Rice Bowl, curated as a bowl meal base for recommendation and side pairing.",active
+MB_FISH_CURRY_RICE_BOWL,FISH_CURRY_RICE_BOWL,Fish Curry Rice Bowl,bowl,bowl,false,"Fish Curry Rice Bowl, curated as a bowl meal base for recommendation and side pairing.",active
+MB_DAL_BAATI,DAL_BAATI,Dal Baati,north_indian_meal,plate,true,"Dal Baati, curated as a north indian meal meal base for recommendation and side pairing.",active
+MB_POHA,POHA,Poha,snack,plate,true,"Poha, curated as a snack meal base for recommendation and side pairing.",active
+MB_SABUDANA_KHICHDI,SABUDANA_KHICHDI,Sabudana Khichdi,snack,plate,true,"Sabudana Khichdi, curated as a snack meal base for recommendation and side pairing.",active
+MB_DHOKLA,DHOKLA,Dhokla,snack,plate,true,"Dhokla, curated as a snack meal base for recommendation and side pairing.",active
+MB_SUNDAL,SUNDAL,Sundal,snack,plate,true,"Sundal, curated as a snack meal base for recommendation and side pairing.",active
+MB_MASALA_VADA,MASALA_VADA,Masala Vada,snack,plate,true,"Masala Vada, curated as a snack meal base for recommendation and side pairing.",active
+MB_KEERAI_VADA,KEERAI_VADA,Keerai Vada,snack,plate,true,"Keerai Vada, curated as a snack meal base for recommendation and side pairing.",active
+MB_VAZHAIPOO_VADA,VAZHAIPOO_VADA,Vazhaipoo Vada,snack,plate,true,"Vazhaipoo Vada, curated as a snack meal base for recommendation and side pairing.",active
+MB_BONDA,BONDA,Bonda,snack,plate,true,"Bonda, curated as a snack meal base for recommendation and side pairing.",active
+MB_ASSORTED_BAJJI,ASSORTED_BAJJI,Assorted Bajji,snack,plate,true,"Assorted Bajji, curated as a snack meal base for recommendation and side pairing.",active
+MB_ONION_PAKODA,ONION_PAKODA,Onion Pakoda,snack,plate,true,"Onion Pakoda, curated as a snack meal base for recommendation and side pairing.",active
+MB_SAMOSA,SAMOSA,Samosa,snack,plate,true,"Samosa, curated as a snack meal base for recommendation and side pairing.",active
+MB_KACHORI,KACHORI,Kachori,snack,plate,true,"Kachori, curated as a snack meal base for recommendation and side pairing.",active
+MB_VEG_CUTLET,VEG_CUTLET,Vegetable Cutlet,snack,plate,true,"Vegetable Cutlet, curated as a snack meal base for recommendation and side pairing.",active
+MB_BHEL_PURI,BHEL_PURI,Bhel Puri,snack,plate,true,"Bhel Puri, curated as a snack meal base for recommendation and side pairing.",active
+MB_PANI_PURI,PANI_PURI,Pani Puri,snack,plate,true,"Pani Puri, curated as a snack meal base for recommendation and side pairing.",active
+MB_SEV_PURI,SEV_PURI,Sev Puri,snack,plate,true,"Sev Puri, curated as a snack meal base for recommendation and side pairing.",active
+MB_DAHI_PURI,DAHI_PURI,Dahi Puri,snack,plate,true,"Dahi Puri, curated as a snack meal base for recommendation and side pairing.",active
+MB_ALOO_TIKKI_CHAAT,ALOO_TIKKI_CHAAT,Aloo Tikki Chaat,snack,plate,true,"Aloo Tikki Chaat, curated as a snack meal base for recommendation and side pairing.",active
+MB_VEG_MOMOS,VEG_MOMOS,Vegetable Momos,snack,plate,true,"Vegetable Momos, curated as a snack meal base for recommendation and side pairing.",active
+MB_CHICKEN_MOMOS,CHICKEN_MOMOS,Chicken Momos,snack,plate,false,"Chicken Momos, curated as a snack meal base for recommendation and side pairing.",active
+MB_BREAD_OMELETTE,BREAD_OMELETTE,Bread Omelette,snack,plate,false,"Bread Omelette, curated as a snack meal base for recommendation and side pairing.",active

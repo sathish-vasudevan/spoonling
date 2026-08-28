@@ -1,0 +1,2 @@
+-- Intentionally empty. Inventory, cuisines, bases, sides and affinities are not seeded by this migration.
+-- No reliable locked-district seed was found in the repository.

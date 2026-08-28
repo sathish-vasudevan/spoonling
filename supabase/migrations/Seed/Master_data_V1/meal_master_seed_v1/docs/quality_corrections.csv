@@ -1,0 +1,7 @@
+﻿loop,entity,record_key,issue,action
+1_to_2,base_side_affinity,MB_PAROTTA|SD_CHICKEN_SALNA,nonveg_default_for_veg_base,default flag removed
+1_to_2,base_side_affinity,MB_BUN_PAROTTA|SD_CHICKEN_SALNA,nonveg_default_for_veg_base,default flag removed
+1_to_2,base_side_affinity,MB_COIN_PAROTTA|SD_CHICKEN_SALNA,nonveg_default_for_veg_base,default flag removed
+1_to_2,base_side_affinity,MB_CEYLON_PAROTTA|SD_CHICKEN_SALNA,nonveg_default_for_veg_base,default flag removed
+1_to_2,base_side_affinity,MB_KUSKA|SD_CHICKEN_SALNA,nonveg_default_for_veg_base,default flag removed
+1_to_2,base_side_affinity,MB_KUSKA|SD_MUTTON_SALNA,nonveg_default_for_veg_base,default flag removed
